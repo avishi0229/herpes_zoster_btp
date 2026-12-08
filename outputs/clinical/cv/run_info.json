@@ -1,0 +1,47 @@
+{
+  "dataset": "data/processed/scin_clinical_expanded.csv",
+  "n_cases": 224,
+  "n_hz": 56,
+  "n_non_hz": 168,
+  "n_folds": 5,
+  "seed": 42,
+  "categorical_features": [
+    "age_group",
+    "sex_at_birth",
+    "fitzpatrick_skin_type",
+    "condition_duration"
+  ],
+  "binary_features": [
+    "textures_raised_or_bumpy",
+    "textures_flat",
+    "textures_rough_or_flaky",
+    "textures_fluid_filled",
+    "body_parts_head_or_neck",
+    "body_parts_arm",
+    "body_parts_palm",
+    "body_parts_back_of_hand",
+    "body_parts_torso_front",
+    "body_parts_torso_back",
+    "body_parts_buttocks",
+    "body_parts_leg",
+    "body_parts_foot_top_or_side",
+    "body_parts_foot_sole",
+    "condition_symptoms_itching",
+    "condition_symptoms_burning",
+    "condition_symptoms_pain",
+    "other_symptoms_chills",
+    "other_symptoms_fatigue"
+  ],
+  "excluded_features": [
+    "other_symptoms_fever"
+  ],
+  "models": [
+    "Logistic Regression",
+    "Clinical Encoder"
+  ],
+  "encoder_hidden_dim": 32,
+  "encoder_embedding_dim": 16,
+  "encoder_early_stopping": "Inner 20% split of each outer training fold; refit on full outer training fold for selected epoch count",
+  "class_imbalance_handling": "class_weight='balanced' for Logistic Regression; fold-training pos_weight for Clinical Encoder",
+  "evaluation": "5-fold out-of-fold evaluation; each case is held out exactly once"
+}
