@@ -1,0 +1,1160 @@
+image_id,dataset,original_label,unified_label,role,orig_split,dup_group,group_id,split,fold
+infectious/test_set/BA- cellulitis/BA- cellulitis (1).webp,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:0,infectious:g0,train,2
+infectious/test_set/BA- cellulitis/BA- cellulitis (104).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:1,infectious:g1,train,4
+infectious/test_set/BA- cellulitis/BA- cellulitis (106).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:2,infectious:g2,train,4
+infectious/test_set/BA- cellulitis/BA- cellulitis (115).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:3,infectious:g3,val,0
+infectious/test_set/BA- cellulitis/BA- cellulitis (119).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:4,infectious:g4,train,4
+infectious/test_set/BA- cellulitis/BA- cellulitis (124).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:5,infectious:g5,train,4
+infectious/test_set/BA- cellulitis/BA- cellulitis (135).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:6,infectious:g6,train,1
+infectious/test_set/BA- cellulitis/BA- cellulitis (139).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:7,infectious:g7,train,2
+infectious/test_set/BA- cellulitis/BA- cellulitis (144).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:8,infectious:g8,val,0
+infectious/test_set/BA- cellulitis/BA- cellulitis (147).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:9,infectious:g9,train,1
+infectious/test_set/BA- cellulitis/BA- cellulitis (148).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:10,infectious:g10,test,-1
+infectious/test_set/BA- cellulitis/BA- cellulitis (155).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:11,infectious:g11,train,1
+infectious/test_set/BA- cellulitis/BA- cellulitis (17).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:12,infectious:g12,val,0
+infectious/test_set/BA- cellulitis/BA- cellulitis (18).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:13,infectious:g13,train,2
+infectious/test_set/BA- cellulitis/BA- cellulitis (2).png,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:14,infectious:g14,train,2
+infectious/test_set/BA- cellulitis/BA- cellulitis (20).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:4,infectious:g4,train,4
+infectious/test_set/BA- cellulitis/BA- cellulitis (21).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:16,infectious:g16,test,-1
+infectious/test_set/BA- cellulitis/BA- cellulitis (27).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:17,infectious:g17,train,3
+infectious/test_set/BA- cellulitis/BA- cellulitis (3).jpeg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:18,infectious:g18,val,0
+infectious/test_set/BA- cellulitis/BA- cellulitis (31).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:19,infectious:g19,train,3
+infectious/test_set/BA- cellulitis/BA- cellulitis (36).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:20,infectious:g20,train,1
+infectious/test_set/BA- cellulitis/BA- cellulitis (40).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:21,infectious:g21,train,1
+infectious/test_set/BA- cellulitis/BA- cellulitis (50).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:22,infectious:g22,train,4
+infectious/test_set/BA- cellulitis/BA- cellulitis (55).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:23,infectious:g23,train,2
+infectious/test_set/BA- cellulitis/BA- cellulitis (58).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:24,infectious:g24,train,1
+infectious/test_set/BA- cellulitis/BA- cellulitis (63).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:25,infectious:g25,train,4
+infectious/test_set/BA- cellulitis/BA- cellulitis (64).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:26,infectious:g26,train,3
+infectious/test_set/BA- cellulitis/BA- cellulitis (66).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:27,infectious:g27,train,4
+infectious/test_set/BA- cellulitis/BA- cellulitis (69).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:28,infectious:g28,train,4
+infectious/test_set/BA- cellulitis/BA- cellulitis (73).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:29,infectious:g29,train,3
+infectious/test_set/BA- cellulitis/BA- cellulitis (74).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:30,infectious:g30,test,-1
+infectious/test_set/BA- cellulitis/BA- cellulitis (83).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:31,infectious:g31,val,0
+infectious/test_set/BA- cellulitis/BA- cellulitis (84).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:32,infectious:g32,train,2
+infectious/test_set/BA- cellulitis/BA- cellulitis (98).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,test_set,infectious:33,infectious:g33,test,-1
+infectious/test_set/BA-impetigo/10_BA-impetigo (89).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:34,infectious:g34,train,4
+infectious/test_set/BA-impetigo/18_BA-impetigo (82).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:35,infectious:g35,val,0
+infectious/test_set/BA-impetigo/22_BA-impetigo (55).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:36,infectious:g36,train,1
+infectious/test_set/BA-impetigo/27_BA-impetigo (54).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:37,infectious:g37,train,3
+infectious/test_set/BA-impetigo/28_BA-impetigo (6).jpeg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:38,infectious:g38,train,3
+infectious/test_set/BA-impetigo/29_BA-impetigo (22).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:39,infectious:g39,val,0
+infectious/test_set/BA-impetigo/2_BA-impetigo (16).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:40,infectious:g40,train,1
+infectious/test_set/BA-impetigo/31_BA-impetigo (26).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:41,infectious:g41,train,1
+infectious/test_set/BA-impetigo/41_BA-impetigo (89).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:34,infectious:g34,train,4
+infectious/test_set/BA-impetigo/42_BA-impetigo (2).png,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:43,infectious:g43,train,4
+infectious/test_set/BA-impetigo/49_BA-impetigo (17).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:44,infectious:g44,val,0
+infectious/test_set/BA-impetigo/50_BA-impetigo (38).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:45,infectious:g45,train,2
+infectious/test_set/BA-impetigo/59_BA-impetigo (6).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:46,infectious:g46,test,-1
+infectious/test_set/BA-impetigo/60_BA-impetigo (3).png,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:47,infectious:g47,test,-1
+infectious/test_set/BA-impetigo/62_BA-impetigo (23).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:48,infectious:g48,train,4
+infectious/test_set/BA-impetigo/64_BA-impetigo (2).png,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:49,infectious:g49,train,4
+infectious/test_set/BA-impetigo/88_BA-impetigo (67).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:50,infectious:g50,train,1
+infectious/test_set/BA-impetigo/89_BA-impetigo (86).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:51,infectious:g51,val,0
+infectious/test_set/BA-impetigo/98_BA-impetigo (74).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:52,infectious:g52,test,-1
+infectious/test_set/BA-impetigo/9_BA-impetigo (42).jpg,infectious,BA-impetigo,impetigo,hard_negative,test_set,infectious:53,infectious:g53,val,0
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (1).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:54,infectious:g54,val,0
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (1).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:55,infectious:g55,train,4
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (1).png,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:56,infectious:g56,train,2
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (10).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:478,infectious:g57,train,3
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (11).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:58,infectious:g58,train,4
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (12).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:59,infectious:g59,train,2
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (13).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:60,infectious:g60,train,3
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (14).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:61,infectious:g61,train,1
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (15).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:62,infectious:g62,val,0
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (16).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:63,infectious:g63,train,3
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (17).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:55,infectious:g55,train,4
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (18).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:65,infectious:g65,test,-1
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (19).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:66,infectious:g66,val,0
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (2).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:67,infectious:g67,train,1
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (20).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:68,infectious:g68,train,2
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (21).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:69,infectious:g69,val,0
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (22).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:70,infectious:g70,test,-1
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (23).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:71,infectious:g71,train,4
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (24).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:72,infectious:g72,train,1
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (25).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:73,infectious:g73,train,2
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (26).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:74,infectious:g74,test,-1
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (27).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:75,infectious:g75,train,2
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (28).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:76,infectious:g76,train,2
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (29).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:77,infectious:g77,train,3
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (3).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:78,infectious:g78,val,0
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (30).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:79,infectious:g79,train,4
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (4).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:80,infectious:g80,val,0
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (5).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:81,infectious:g81,train,3
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (6).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:59,infectious:g59,train,2
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (7).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:80,infectious:g80,val,0
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (8).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:84,infectious:g84,val,0
+infectious/test_set/FU-athlete-foot/FU-athlete-foot (9).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,test_set,infectious:85,infectious:g85,test,-1
+infectious/test_set/FU-nail-fungus/_0_5445.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:86,infectious:g86,train,4
+infectious/test_set/FU-nail-fungus/_10_1593.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:87,infectious:g87,train,2
+infectious/test_set/FU-nail-fungus/_11_8230.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:88,infectious:g88,val,0
+infectious/test_set/FU-nail-fungus/_12_2082.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:89,infectious:g89,val,0
+infectious/test_set/FU-nail-fungus/_15_9151.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:90,infectious:g90,train,3
+infectious/test_set/FU-nail-fungus/_19_7696.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:91,infectious:g91,train,2
+infectious/test_set/FU-nail-fungus/_20_160.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:92,infectious:g92,train,2
+infectious/test_set/FU-nail-fungus/_22_9889.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:93,infectious:g93,train,4
+infectious/test_set/FU-nail-fungus/_25_9641.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:94,infectious:g94,train,4
+infectious/test_set/FU-nail-fungus/_26_6729.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:95,infectious:g95,val,0
+infectious/test_set/FU-nail-fungus/_28_4461.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:96,infectious:g96,test,-1
+infectious/test_set/FU-nail-fungus/_30_9855.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:97,infectious:g97,train,2
+infectious/test_set/FU-nail-fungus/_31_2446.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:98,infectious:g98,train,4
+infectious/test_set/FU-nail-fungus/_33_237.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:99,infectious:g99,train,2
+infectious/test_set/FU-nail-fungus/_33_8330.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:100,infectious:g100,train,1
+infectious/test_set/FU-nail-fungus/_39_1950.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:101,infectious:g101,train,3
+infectious/test_set/FU-nail-fungus/_39_8004.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:102,infectious:g102,test,-1
+infectious/test_set/FU-nail-fungus/_40_7849.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:103,infectious:g103,train,1
+infectious/test_set/FU-nail-fungus/_44_3754.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:104,infectious:g104,test,-1
+infectious/test_set/FU-nail-fungus/_47_6313.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:105,infectious:g105,train,1
+infectious/test_set/FU-nail-fungus/_48_1583.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:106,infectious:g106,test,-1
+infectious/test_set/FU-nail-fungus/_52_305.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:107,infectious:g107,train,4
+infectious/test_set/FU-nail-fungus/_53_2402.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:108,infectious:g108,train,3
+infectious/test_set/FU-nail-fungus/_55_5110.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:109,infectious:g109,val,0
+infectious/test_set/FU-nail-fungus/_56_4689.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:110,infectious:g110,train,4
+infectious/test_set/FU-nail-fungus/_57_1019.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:111,infectious:g111,train,4
+infectious/test_set/FU-nail-fungus/_59_1389.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:112,infectious:g112,train,3
+infectious/test_set/FU-nail-fungus/_5_8221.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:113,infectious:g113,train,4
+infectious/test_set/FU-nail-fungus/_62_6442.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:114,infectious:g114,train,4
+infectious/test_set/FU-nail-fungus/_67_646.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:115,infectious:g115,train,1
+infectious/test_set/FU-nail-fungus/_67_8050.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:116,infectious:g116,train,4
+infectious/test_set/FU-nail-fungus/_6_2845.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:117,infectious:g117,train,4
+infectious/test_set/FU-nail-fungus/_70_1578.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,test_set,infectious:118,infectious:g118,val,0
+infectious/test_set/FU-ringworm/107_FU-ringworm (16).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:119,infectious:g119,val,0
+infectious/test_set/FU-ringworm/16_FU-ringworm (59).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:120,infectious:g120,train,4
+infectious/test_set/FU-ringworm/21_FU-ringworm (5).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:127,infectious:g121,train,3
+infectious/test_set/FU-ringworm/31_FU-ringworm (62).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:122,infectious:g122,train,1
+infectious/test_set/FU-ringworm/32_FU-ringworm (33).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:123,infectious:g123,train,2
+infectious/test_set/FU-ringworm/35_FU-ringworm (20).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:124,infectious:g124,train,3
+infectious/test_set/FU-ringworm/40_FU-ringworm (17).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:125,infectious:g125,test,-1
+infectious/test_set/FU-ringworm/42_FU-ringworm (36).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:126,infectious:g126,test,-1
+infectious/test_set/FU-ringworm/44_FU-ringworm (5).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:127,infectious:g121,train,3
+infectious/test_set/FU-ringworm/47_FU-ringworm (9).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:128,infectious:g128,test,-1
+infectious/test_set/FU-ringworm/4_FU-ringworm (21).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:129,infectious:g129,val,0
+infectious/test_set/FU-ringworm/50_FU-ringworm (36).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:130,infectious:g130,train,3
+infectious/test_set/FU-ringworm/53_FU-ringworm (60).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:131,infectious:g131,val,0
+infectious/test_set/FU-ringworm/62_FU-ringworm (8).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:132,infectious:g132,test,-1
+infectious/test_set/FU-ringworm/64_FU-ringworm (19).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:133,infectious:g133,train,4
+infectious/test_set/FU-ringworm/67_FU-ringworm (9).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:134,infectious:g134,train,4
+infectious/test_set/FU-ringworm/73_FU-ringworm (27).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:135,infectious:g135,val,0
+infectious/test_set/FU-ringworm/75_FU-ringworm (27).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:135,infectious:g135,val,0
+infectious/test_set/FU-ringworm/76_FU-ringworm (22).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:137,infectious:g137,train,4
+infectious/test_set/FU-ringworm/77_FU-ringworm (10).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:138,infectious:g138,train,3
+infectious/test_set/FU-ringworm/81_FU-ringworm (6).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:139,infectious:g139,train,3
+infectious/test_set/FU-ringworm/87_FU-ringworm (59).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:140,infectious:g140,test,-1
+infectious/test_set/FU-ringworm/94_FU-ringworm (48).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,test_set,infectious:141,infectious:g141,train,4
+infectious/test_set/PA-cutaneous-larva-migrans/0_PA-cutaneous-larva-migrans (40).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:142,infectious:g142,train,3
+infectious/test_set/PA-cutaneous-larva-migrans/103_PA-cutaneous-larva-migrans (20).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:143,infectious:g143,train,3
+infectious/test_set/PA-cutaneous-larva-migrans/104_PA-cutaneous-larva-migrans (62).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:144,infectious:g144,train,2
+infectious/test_set/PA-cutaneous-larva-migrans/106_PA-cutaneous-larva-migrans (65).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:145,infectious:g145,train,2
+infectious/test_set/PA-cutaneous-larva-migrans/111_PA-cutaneous-larva-migrans (19).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:146,infectious:g146,train,1
+infectious/test_set/PA-cutaneous-larva-migrans/117_PA-cutaneous-larva-migrans (49).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:147,infectious:g147,test,-1
+infectious/test_set/PA-cutaneous-larva-migrans/119_PA-cutaneous-larva-migrans (47).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:148,infectious:g148,train,1
+infectious/test_set/PA-cutaneous-larva-migrans/11_PA-cutaneous-larva-migrans (28).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:149,infectious:g149,test,-1
+infectious/test_set/PA-cutaneous-larva-migrans/124_PA-cutaneous-larva-migrans (51).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:150,infectious:g150,test,-1
+infectious/test_set/PA-cutaneous-larva-migrans/13_PA-cutaneous-larva-migrans (3).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:151,infectious:g151,train,1
+infectious/test_set/PA-cutaneous-larva-migrans/21_PA-cutaneous-larva-migrans (12).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:152,infectious:g152,train,4
+infectious/test_set/PA-cutaneous-larva-migrans/25_PA-cutaneous-larva-migrans (38).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:153,infectious:g153,test,-1
+infectious/test_set/PA-cutaneous-larva-migrans/2_PA-cutaneous-larva-migrans (9).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:154,infectious:g154,train,1
+infectious/test_set/PA-cutaneous-larva-migrans/44_PA-cutaneous-larva-migrans (13).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:155,infectious:g155,train,2
+infectious/test_set/PA-cutaneous-larva-migrans/4_PA-cutaneous-larva-migrans (18).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:156,infectious:g156,test,-1
+infectious/test_set/PA-cutaneous-larva-migrans/54_PA-cutaneous-larva-migrans (34).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:157,infectious:g157,train,4
+infectious/test_set/PA-cutaneous-larva-migrans/56_PA-cutaneous-larva-migrans (4).jpeg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:158,infectious:g158,val,0
+infectious/test_set/PA-cutaneous-larva-migrans/5_PA-cutaneous-larva-migrans (31).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:159,infectious:g159,train,4
+infectious/test_set/PA-cutaneous-larva-migrans/66_PA-cutaneous-larva-migrans (56).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:160,infectious:g160,train,2
+infectious/test_set/PA-cutaneous-larva-migrans/68_PA-cutaneous-larva-migrans (33).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:161,infectious:g161,train,2
+infectious/test_set/PA-cutaneous-larva-migrans/69_PA-cutaneous-larva-migrans (58).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:162,infectious:g162,train,2
+infectious/test_set/PA-cutaneous-larva-migrans/71_PA-cutaneous-larva-migrans (30).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:163,infectious:g163,train,4
+infectious/test_set/PA-cutaneous-larva-migrans/72_PA-cutaneous-larva-migrans (19).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:146,infectious:g146,train,1
+infectious/test_set/PA-cutaneous-larva-migrans/86_PA-cutaneous-larva-migrans (6).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:165,infectious:g165,test,-1
+infectious/test_set/PA-cutaneous-larva-migrans/92_PA-cutaneous-larva-migrans (51).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,test_set,infectious:150,infectious:g150,test,-1
+infectious/test_set/VI-chickenpox/0_VI-chickenpox (2).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:167,infectious:g167,train,1
+infectious/test_set/VI-chickenpox/105_VI-chickenpox (2).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:168,infectious:g168,train,1
+infectious/test_set/VI-chickenpox/107_VI-chickenpox (17).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:169,infectious:g169,train,4
+infectious/test_set/VI-chickenpox/111_VI-chickenpox (17).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:169,infectious:g169,train,4
+infectious/test_set/VI-chickenpox/121_VI-chickenpox (18).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:171,infectious:g171,test,-1
+infectious/test_set/VI-chickenpox/122_VI-chickenpox (7).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:172,infectious:g172,train,2
+infectious/test_set/VI-chickenpox/124_VI-chickenpox (4).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:173,infectious:g173,train,4
+infectious/test_set/VI-chickenpox/125_VI-chickenpox (3).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:912,infectious:g174,train,4
+infectious/test_set/VI-chickenpox/12_VI-chickenpox (27).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:175,infectious:g175,train,2
+infectious/test_set/VI-chickenpox/133_VI-chickenpox (3).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:176,infectious:g176,train,2
+infectious/test_set/VI-chickenpox/143_VI-chickenpox (20).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:177,infectious:g177,train,4
+infectious/test_set/VI-chickenpox/14_VI-chickenpox (20).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:178,infectious:g178,train,3
+infectious/test_set/VI-chickenpox/158_VI-chickenpox (17).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:169,infectious:g169,train,4
+infectious/test_set/VI-chickenpox/15_VI-chickenpox (1).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:180,infectious:g180,val,0
+infectious/test_set/VI-chickenpox/161_VI-chickenpox (12).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:181,infectious:g181,val,0
+infectious/test_set/VI-chickenpox/164_VI-chickenpox (1).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:182,infectious:g182,test,-1
+infectious/test_set/VI-chickenpox/166_VI-chickenpox (10).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:183,infectious:g183,val,0
+infectious/test_set/VI-chickenpox/168_VI-chickenpox (25).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:184,infectious:g184,test,-1
+infectious/test_set/VI-chickenpox/17_VI-chickenpox (27).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:185,infectious:g185,test,-1
+infectious/test_set/VI-chickenpox/25_VI-chickenpox (2).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:186,infectious:g186,test,-1
+infectious/test_set/VI-chickenpox/29_VI-chickenpox (16).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:187,infectious:g187,val,0
+infectious/test_set/VI-chickenpox/30_VI-chickenpox (26).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:188,infectious:g188,train,4
+infectious/test_set/VI-chickenpox/39_VI-chickenpox (11).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:189,infectious:g189,test,-1
+infectious/test_set/VI-chickenpox/40_VI-chickenpox (22).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:190,infectious:g190,val,0
+infectious/test_set/VI-chickenpox/53_VI-chickenpox (2).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:167,infectious:g167,train,1
+infectious/test_set/VI-chickenpox/56_VI-chickenpox (15).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:192,infectious:g192,train,2
+infectious/test_set/VI-chickenpox/60_VI-chickenpox (12).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:193,infectious:g193,train,3
+infectious/test_set/VI-chickenpox/80_VI-chickenpox (14).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:194,infectious:g194,val,0
+infectious/test_set/VI-chickenpox/81_VI-chickenpox (20).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:178,infectious:g178,train,3
+infectious/test_set/VI-chickenpox/83_VI-chickenpox (4).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:196,infectious:g196,train,3
+infectious/test_set/VI-chickenpox/86_VI-chickenpox (24).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:180,infectious:g180,val,0
+infectious/test_set/VI-chickenpox/87_VI-chickenpox (25).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:198,infectious:g198,test,-1
+infectious/test_set/VI-chickenpox/98_VI-chickenpox (1).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:180,infectious:g180,val,0
+infectious/test_set/VI-chickenpox/9_VI-chickenpox (5).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,test_set,infectious:954,infectious:g200,train,3
+infectious/test_set/VI-shingles/100_VI-shingles (27).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:201,infectious:g201,train,2
+infectious/test_set/VI-shingles/106_VI-shingles (23).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:202,infectious:g202,test,-1
+infectious/test_set/VI-shingles/124_VI-shingles (3).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:203,infectious:g203,train,2
+infectious/test_set/VI-shingles/127_VI-shingles (32).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:204,infectious:g204,train,4
+infectious/test_set/VI-shingles/132_VI-shingles (6).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:205,infectious:g205,train,1
+infectious/test_set/VI-shingles/136_VI-shingles (10).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:206,infectious:g206,train,1
+infectious/test_set/VI-shingles/137_VI-shingles (4).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:207,infectious:g207,val,0
+infectious/test_set/VI-shingles/138_VI-shingles (3).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:208,infectious:g208,test,-1
+infectious/test_set/VI-shingles/139_VI-shingles (10).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:209,infectious:g209,train,2
+infectious/test_set/VI-shingles/13_VI-shingles (3).jpeg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:210,infectious:g210,val,0
+infectious/test_set/VI-shingles/142_VI-shingles (34).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:211,infectious:g211,train,4
+infectious/test_set/VI-shingles/143_VI-shingles (14).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:1145,infectious:g212,train,4
+infectious/test_set/VI-shingles/148_VI-shingles (9).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:213,infectious:g213,val,0
+infectious/test_set/VI-shingles/149_VI-shingles (26).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:214,infectious:g214,val,0
+infectious/test_set/VI-shingles/158_VI-shingles (9).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:215,infectious:g215,train,2
+infectious/test_set/VI-shingles/160_VI-shingles (30).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:1073,infectious:g216,train,1
+infectious/test_set/VI-shingles/161_VI-shingles (4).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:207,infectious:g207,val,0
+infectious/test_set/VI-shingles/16_VI-shingles (12).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:218,infectious:g218,train,3
+infectious/test_set/VI-shingles/18_VI-shingles (18).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:219,infectious:g219,test,-1
+infectious/test_set/VI-shingles/25_VI-shingles (12).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:220,infectious:g220,train,1
+infectious/test_set/VI-shingles/27_VI-shingles (1).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:221,infectious:g221,val,0
+infectious/test_set/VI-shingles/31_VI-shingles (30).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:222,infectious:g222,train,2
+infectious/test_set/VI-shingles/42_VI-shingles (1).jpeg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:223,infectious:g223,train,1
+infectious/test_set/VI-shingles/47_VI-shingles (9).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:215,infectious:g215,train,2
+infectious/test_set/VI-shingles/51_VI-shingles (21).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:225,infectious:g225,train,4
+infectious/test_set/VI-shingles/57_VI-shingles (27).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:201,infectious:g201,train,2
+infectious/test_set/VI-shingles/66_VI-shingles (11).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:227,infectious:g227,train,2
+infectious/test_set/VI-shingles/70_VI-shingles (29).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:228,infectious:g228,train,2
+infectious/test_set/VI-shingles/78_VI-shingles (13).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:229,infectious:g229,train,3
+infectious/test_set/VI-shingles/89_VI-shingles (17).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:230,infectious:g230,test,-1
+infectious/test_set/VI-shingles/8_VI-shingles (15).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:231,infectious:g231,train,2
+infectious/test_set/VI-shingles/93_VI-shingles (3).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:208,infectious:g208,test,-1
+infectious/test_set/VI-shingles/99_VI-shingles (26).jpg,infectious,VI-shingles,herpes_zoster,zoster,test_set,infectious:214,infectious:g214,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (1).jpeg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:234,infectious:g234,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (1).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:2,infectious:g2,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (1).png,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:236,infectious:g236,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (10).jpeg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:237,infectious:g237,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (10).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:238,infectious:g238,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (100).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:239,infectious:g239,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (101).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:240,infectious:g240,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (102).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:241,infectious:g241,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (103).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:242,infectious:g242,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (105).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:243,infectious:g243,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (107).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:244,infectious:g244,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (108).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:242,infectious:g242,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (109).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:246,infectious:g246,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (11).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:247,infectious:g247,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (110).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:248,infectious:g248,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (111).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:249,infectious:g249,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (112).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:250,infectious:g250,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (113).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:251,infectious:g251,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (114).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:252,infectious:g252,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (116).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:253,infectious:g253,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (117).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:254,infectious:g254,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (118).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:10,infectious:g10,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (12).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:252,infectious:g252,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (120).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:257,infectious:g257,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (121).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:258,infectious:g258,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (122).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:259,infectious:g259,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (123).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:0,infectious:g0,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (125).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:261,infectious:g261,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (126).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:262,infectious:g262,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (127).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:263,infectious:g263,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (128).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:264,infectious:g264,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (129).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:265,infectious:g265,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (13).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:266,infectious:g266,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (130).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:340,infectious:g267,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (131).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:268,infectious:g268,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (132).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:269,infectious:g269,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (133).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:270,infectious:g270,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (134).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:271,infectious:g271,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (136).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:272,infectious:g272,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (137).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:273,infectious:g273,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (138).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:274,infectious:g274,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (14).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:275,infectious:g275,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (140).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:276,infectious:g276,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (141).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:277,infectious:g277,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (142).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:278,infectious:g278,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (143).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:279,infectious:g279,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (145).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:280,infectious:g280,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (146).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:281,infectious:g281,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (149).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:282,infectious:g282,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (15).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:283,infectious:g283,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (150).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:284,infectious:g284,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (151).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:285,infectious:g285,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (152).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:286,infectious:g286,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (153).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:287,infectious:g287,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (154).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:288,infectious:g288,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (16).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:289,infectious:g289,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (19).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:290,infectious:g290,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (2).jpeg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:291,infectious:g291,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (2).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:18,infectious:g18,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (2).webp,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:293,infectious:g293,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (22).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:8,infectious:g8,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (23).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:295,infectious:g295,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (24).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:296,infectious:g296,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (25).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:237,infectious:g237,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (26).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:298,infectious:g298,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (28).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:299,infectious:g299,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (29).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:300,infectious:g300,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (3).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:301,infectious:g301,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (3).png,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:302,infectious:g302,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (30).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:303,infectious:g303,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (32).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:304,infectious:g304,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (33).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:305,infectious:g305,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (34).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:306,infectious:g306,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (35).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:247,infectious:g247,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (37).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:308,infectious:g308,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (38).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:309,infectious:g309,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (39).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:310,infectious:g310,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (4).jpeg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:19,infectious:g19,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (4).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:312,infectious:g312,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (41).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:313,infectious:g313,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (42).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:314,infectious:g314,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (43).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:315,infectious:g315,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (44).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:316,infectious:g316,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (45).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:317,infectious:g317,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (46).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:318,infectious:g318,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (47).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:319,infectious:g319,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (48).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:236,infectious:g236,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (49).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:321,infectious:g321,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (5).jpeg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:322,infectious:g322,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (5).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:323,infectious:g323,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (51).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:324,infectious:g324,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (52).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:325,infectious:g325,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (53).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:326,infectious:g326,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (54).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:327,infectious:g327,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (56).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:266,infectious:g266,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (57).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:329,infectious:g329,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (59).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:330,infectious:g330,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (6).jpeg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:283,infectious:g283,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (6).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:332,infectious:g332,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (60).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:333,infectious:g333,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (61).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:334,infectious:g334,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (62).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:335,infectious:g335,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (65).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:336,infectious:g336,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (67).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:337,infectious:g337,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (68).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:338,infectious:g338,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (7).jpeg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:302,infectious:g302,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (7).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:340,infectious:g267,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (70).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:340,infectious:g267,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (71).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:342,infectious:g342,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (72).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:343,infectious:g343,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (75).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:344,infectious:g344,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (76).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:345,infectious:g345,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (77).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:346,infectious:g346,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (78).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:347,infectious:g347,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (79).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:8,infectious:g8,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (8).jpeg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:289,infectious:g289,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (8).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:10,infectious:g10,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (80).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:351,infectious:g351,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (81).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:352,infectious:g352,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (82).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:353,infectious:g353,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (85).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:354,infectious:g354,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (86).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:355,infectious:g355,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (87).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:356,infectious:g356,train,1
+infectious/train_set/BA- cellulitis/BA- cellulitis (88).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:301,infectious:g301,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (89).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:358,infectious:g358,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (9).jpeg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:238,infectious:g238,train,3
+infectious/train_set/BA- cellulitis/BA- cellulitis (9).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:360,infectious:g360,train,4
+infectious/train_set/BA- cellulitis/BA- cellulitis (90).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:361,infectious:g361,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (91).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:362,infectious:g362,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (92).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:363,infectious:g363,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (93).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:364,infectious:g364,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (94).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:365,infectious:g365,test,-1
+infectious/train_set/BA- cellulitis/BA- cellulitis (95).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:366,infectious:g366,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (96).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:367,infectious:g367,train,2
+infectious/train_set/BA- cellulitis/BA- cellulitis (97).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:368,infectious:g368,val,0
+infectious/train_set/BA- cellulitis/BA- cellulitis (99).jpg,infectious,BA- cellulitis,cellulitis,hard_negative,train_set,infectious:369,infectious:g369,test,-1
+infectious/train_set/BA-impetigo/0_BA-impetigo (88).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:370,infectious:g370,train,4
+infectious/train_set/BA-impetigo/11_BA-impetigo (77).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:38,infectious:g38,train,3
+infectious/train_set/BA-impetigo/12_BA-impetigo (89).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:34,infectious:g34,train,4
+infectious/train_set/BA-impetigo/13_BA-impetigo (2).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:373,infectious:g373,train,2
+infectious/train_set/BA-impetigo/14_BA-impetigo (5).jpeg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:374,infectious:g374,train,4
+infectious/train_set/BA-impetigo/15_BA-impetigo (38).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:375,infectious:g375,train,4
+infectious/train_set/BA-impetigo/16_BA-impetigo (5).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:376,infectious:g376,train,2
+infectious/train_set/BA-impetigo/17_BA-impetigo (66).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:377,infectious:g377,test,-1
+infectious/train_set/BA-impetigo/19_BA-impetigo (4).png,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:378,infectious:g378,train,4
+infectious/train_set/BA-impetigo/1_BA-impetigo (60).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:379,infectious:g379,train,3
+infectious/train_set/BA-impetigo/20_BA-impetigo (50).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:380,infectious:g380,val,0
+infectious/train_set/BA-impetigo/21_BA-impetigo (64).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:381,infectious:g381,train,4
+infectious/train_set/BA-impetigo/23_BA-impetigo (43).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:382,infectious:g382,train,1
+infectious/train_set/BA-impetigo/24_BA-impetigo (67).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:383,infectious:g383,test,-1
+infectious/train_set/BA-impetigo/25_BA-impetigo (48).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:384,infectious:g384,train,3
+infectious/train_set/BA-impetigo/26_BA-impetigo (73).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:385,infectious:g385,train,1
+infectious/train_set/BA-impetigo/30_BA-impetigo (4).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:386,infectious:g386,train,3
+infectious/train_set/BA-impetigo/32_BA-impetigo (85).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:387,infectious:g387,val,0
+infectious/train_set/BA-impetigo/33_BA-impetigo (53).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:388,infectious:g388,train,1
+infectious/train_set/BA-impetigo/34_BA-impetigo (40).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:389,infectious:g389,train,4
+infectious/train_set/BA-impetigo/35_BA-impetigo (10).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:390,infectious:g390,val,0
+infectious/train_set/BA-impetigo/36_BA-impetigo (30).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:391,infectious:g391,train,2
+infectious/train_set/BA-impetigo/37_BA-impetigo (7).jpeg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:392,infectious:g392,test,-1
+infectious/train_set/BA-impetigo/38_BA-impetigo (60).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:393,infectious:g393,train,3
+infectious/train_set/BA-impetigo/39_BA-impetigo (55).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:394,infectious:g394,train,2
+infectious/train_set/BA-impetigo/3_BA-impetigo (77).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:38,infectious:g38,train,3
+infectious/train_set/BA-impetigo/40_BA-impetigo (66).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:396,infectious:g396,val,0
+infectious/train_set/BA-impetigo/43_BA-impetigo (78).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:397,infectious:g397,train,3
+infectious/train_set/BA-impetigo/44_BA-impetigo (11).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:398,infectious:g398,test,-1
+infectious/train_set/BA-impetigo/45_BA-impetigo (37).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:399,infectious:g399,test,-1
+infectious/train_set/BA-impetigo/46_BA-impetigo (53).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:400,infectious:g400,train,3
+infectious/train_set/BA-impetigo/47_BA-impetigo (25).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:401,infectious:g401,test,-1
+infectious/train_set/BA-impetigo/48_BA-impetigo (17).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:44,infectious:g44,val,0
+infectious/train_set/BA-impetigo/4_BA-impetigo (34).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:403,infectious:g403,test,-1
+infectious/train_set/BA-impetigo/51_BA-impetigo (71).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:404,infectious:g404,train,2
+infectious/train_set/BA-impetigo/52_BA-impetigo (17).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:44,infectious:g44,val,0
+infectious/train_set/BA-impetigo/53_BA-impetigo (42).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:406,infectious:g406,val,0
+infectious/train_set/BA-impetigo/54_BA-impetigo (36).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:407,infectious:g407,train,2
+infectious/train_set/BA-impetigo/55_BA-impetigo (10).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:390,infectious:g390,val,0
+infectious/train_set/BA-impetigo/56_BA-impetigo (3).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:409,infectious:g409,test,-1
+infectious/train_set/BA-impetigo/57_BA-impetigo (6).jpeg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:38,infectious:g38,train,3
+infectious/train_set/BA-impetigo/58_BA-impetigo (18).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:385,infectious:g385,train,1
+infectious/train_set/BA-impetigo/5_BA-impetigo (27).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:412,infectious:g412,test,-1
+infectious/train_set/BA-impetigo/61_BA-impetigo (53).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:413,infectious:g413,train,1
+infectious/train_set/BA-impetigo/63_BA-impetigo (33).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:414,infectious:g414,train,1
+infectious/train_set/BA-impetigo/65_BA-impetigo (3).jpeg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:415,infectious:g415,train,2
+infectious/train_set/BA-impetigo/66_BA-impetigo (1).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:416,infectious:g416,train,3
+infectious/train_set/BA-impetigo/67_BA-impetigo (1).jpeg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:417,infectious:g417,train,1
+infectious/train_set/BA-impetigo/68_BA-impetigo (86).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:418,infectious:g418,train,2
+infectious/train_set/BA-impetigo/69_BA-impetigo (54).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:419,infectious:g419,test,-1
+infectious/train_set/BA-impetigo/6_BA-impetigo (19).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:420,infectious:g420,train,2
+infectious/train_set/BA-impetigo/70_BA-impetigo (51).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:421,infectious:g421,train,4
+infectious/train_set/BA-impetigo/71_BA-impetigo (55).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:422,infectious:g422,test,-1
+infectious/train_set/BA-impetigo/72_BA-impetigo (85).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:423,infectious:g423,val,0
+infectious/train_set/BA-impetigo/73_BA-impetigo (3).jpeg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:424,infectious:g424,test,-1
+infectious/train_set/BA-impetigo/74_BA-impetigo (82).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:425,infectious:g425,train,2
+infectious/train_set/BA-impetigo/75_BA-impetigo (28).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:426,infectious:g426,train,3
+infectious/train_set/BA-impetigo/76_BA-impetigo (65).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:427,infectious:g427,train,4
+infectious/train_set/BA-impetigo/77_BA-impetigo (47).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:428,infectious:g428,train,2
+infectious/train_set/BA-impetigo/78_BA-impetigo (12).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:429,infectious:g429,train,2
+infectious/train_set/BA-impetigo/79_BA-impetigo (2).png,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:43,infectious:g43,train,4
+infectious/train_set/BA-impetigo/7_BA-impetigo (56).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:431,infectious:g431,train,4
+infectious/train_set/BA-impetigo/80_BA-impetigo (48).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:432,infectious:g432,train,2
+infectious/train_set/BA-impetigo/81_BA-impetigo (43).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:382,infectious:g382,train,1
+infectious/train_set/BA-impetigo/82_BA-impetigo (16).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:434,infectious:g434,val,0
+infectious/train_set/BA-impetigo/83_BA-impetigo (67).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:50,infectious:g50,train,1
+infectious/train_set/BA-impetigo/84_BA-impetigo (65).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:436,infectious:g436,train,3
+infectious/train_set/BA-impetigo/85_BA-impetigo (74).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:437,infectious:g437,train,1
+infectious/train_set/BA-impetigo/86_BA-impetigo (26).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:418,infectious:g418,train,2
+infectious/train_set/BA-impetigo/87_BA-impetigo (62).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:47,infectious:g47,test,-1
+infectious/train_set/BA-impetigo/8_BA-impetigo (27).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:440,infectious:g440,train,3
+infectious/train_set/BA-impetigo/90_BA-impetigo (45).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:441,infectious:g441,test,-1
+infectious/train_set/BA-impetigo/91_BA-impetigo (16).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:442,infectious:g442,train,1
+infectious/train_set/BA-impetigo/92_BA-impetigo (46).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:443,infectious:g443,train,1
+infectious/train_set/BA-impetigo/93_BA-impetigo (71).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:404,infectious:g404,train,2
+infectious/train_set/BA-impetigo/94_BA-impetigo (6).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:46,infectious:g46,test,-1
+infectious/train_set/BA-impetigo/95_BA-impetigo (4).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:446,infectious:g446,train,3
+infectious/train_set/BA-impetigo/96_BA-impetigo (17).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:44,infectious:g44,val,0
+infectious/train_set/BA-impetigo/97_BA-impetigo (58).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:448,infectious:g448,test,-1
+infectious/train_set/BA-impetigo/99_BA-impetigo (45).jpg,infectious,BA-impetigo,impetigo,hard_negative,train_set,infectious:441,infectious:g441,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (1).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:465,infectious:g450,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (1).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:451,infectious:g451,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (1).png,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:452,infectious:g452,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (10).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:453,infectious:g453,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (10).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:454,infectious:g454,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (11).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:455,infectious:g455,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (11).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:456,infectious:g456,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (12).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:457,infectious:g457,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (12).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:61,infectious:g61,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (13).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:459,infectious:g459,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (13).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:70,infectious:g70,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (14).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:461,infectious:g461,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (14).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:462,infectious:g462,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (15).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:463,infectious:g463,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (15).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:464,infectious:g464,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (16).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:465,infectious:g450,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (16).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:466,infectious:g466,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (17).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:465,infectious:g450,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (17).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:468,infectious:g468,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (18).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:469,infectious:g469,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (18).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:470,infectious:g470,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (19).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:461,infectious:g461,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (19).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:472,infectious:g472,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (2).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:473,infectious:g473,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (2).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:474,infectious:g474,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (2).png,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:475,infectious:g475,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (20).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:476,infectious:g476,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (21).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:477,infectious:g477,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (22).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:478,infectious:g57,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (23).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:479,infectious:g479,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (24).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:478,infectious:g57,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (25).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:479,infectious:g479,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (26).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:500,infectious:g482,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (27).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:483,infectious:g483,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (28).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:70,infectious:g70,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (29).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:513,infectious:g485,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (3).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:465,infectious:g450,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (3).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:487,infectious:g487,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (3).png,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:452,infectious:g452,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (30).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:489,infectious:g489,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (31).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:71,infectious:g71,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (32).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:491,infectious:g491,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (33).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:70,infectious:g70,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (34).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:493,infectious:g493,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (35).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:500,infectious:g482,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (36).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:495,infectious:g495,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (37).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:496,infectious:g496,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (38).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:466,infectious:g466,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (39).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:498,infectious:g498,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (4).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:465,infectious:g450,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (4).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:500,infectious:g482,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (4).png,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:498,infectious:g498,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (40).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:502,infectious:g502,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (41).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:503,infectious:g503,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (42).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:504,infectious:g504,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (43).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:479,infectious:g479,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (44).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:454,infectious:g454,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (45).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:507,infectious:g507,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (46).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:508,infectious:g508,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (47).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:509,infectious:g509,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (48).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:500,infectious:g482,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (49).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:502,infectious:g502,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (5).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:512,infectious:g512,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (5).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:513,infectious:g485,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (5).png,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:514,infectious:g514,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (50).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:462,infectious:g462,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (51).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:516,infectious:g516,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (52).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:478,infectious:g57,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (53).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:63,infectious:g63,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (54).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:58,infectious:g58,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (55).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:84,infectious:g84,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (56).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:55,infectious:g55,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (57).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:522,infectious:g522,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (58).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:456,infectious:g456,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (59).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:524,infectious:g524,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (6).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:525,infectious:g525,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (6).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:526,infectious:g526,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (6).png,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:514,infectious:g514,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (60).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:513,infectious:g485,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (61).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:529,infectious:g529,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (62).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:502,infectious:g502,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (63).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:531,infectious:g531,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (64).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:496,infectious:g496,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (65).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:85,infectious:g85,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (66).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:534,infectious:g534,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (67).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:61,infectious:g61,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (68).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:536,infectious:g536,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (69).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:513,infectious:g485,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (7).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:461,infectious:g461,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (7).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:56,infectious:g56,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (7).png,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:514,infectious:g514,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (70).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:496,infectious:g496,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (71).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:542,infectious:g542,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (72).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:543,infectious:g543,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (73).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:544,infectious:g544,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (74).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:534,infectious:g534,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (75).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:546,infectious:g546,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (76).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:479,infectious:g479,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (77).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:73,infectious:g73,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (78).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:549,infectious:g549,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (79).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:508,infectious:g508,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (8).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:551,infectious:g551,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (8).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:493,infectious:g493,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (80).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:531,infectious:g531,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (81).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:508,infectious:g508,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (82).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:555,infectious:g555,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (83).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:476,infectious:g476,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (84).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:557,infectious:g557,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (85).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:558,infectious:g558,train,4
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (86).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:493,infectious:g493,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (87).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:513,infectious:g485,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (88).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:555,infectious:g555,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (89).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:74,infectious:g74,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (9).jpeg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:563,infectious:g563,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (9).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:476,infectious:g476,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (90).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:565,infectious:g565,val,0
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (91).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:496,infectious:g496,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (92).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:56,infectious:g56,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (93).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:568,infectious:g568,test,-1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (94).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:493,infectious:g493,train,1
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (95).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:570,infectious:g570,train,2
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (96).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:571,infectious:g571,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (97).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:478,infectious:g57,train,3
+infectious/train_set/FU-athlete-foot/FU-athlete-foot (98).jpg,infectious,FU-athlete-foot,tinea_pedis,easy_negative,train_set,infectious:73,infectious:g73,train,2
+infectious/train_set/FU-nail-fungus/_0_942.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:574,infectious:g574,val,0
+infectious/train_set/FU-nail-fungus/_0_9676.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:575,infectious:g575,train,1
+infectious/train_set/FU-nail-fungus/_10_784.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:576,infectious:g576,train,2
+infectious/train_set/FU-nail-fungus/_11_2944.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:577,infectious:g577,train,3
+infectious/train_set/FU-nail-fungus/_12_278.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:578,infectious:g578,train,3
+infectious/train_set/FU-nail-fungus/_12_7199.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:579,infectious:g579,train,4
+infectious/train_set/FU-nail-fungus/_13_1336.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:580,infectious:g580,train,3
+infectious/train_set/FU-nail-fungus/_13_8842.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:581,infectious:g581,train,3
+infectious/train_set/FU-nail-fungus/_14_3081.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:582,infectious:g582,train,1
+infectious/train_set/FU-nail-fungus/_14_7110.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:583,infectious:g583,test,-1
+infectious/train_set/FU-nail-fungus/_15_9001.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:584,infectious:g584,train,1
+infectious/train_set/FU-nail-fungus/_16_3189.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:585,infectious:g585,train,3
+infectious/train_set/FU-nail-fungus/_16_7935.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:586,infectious:g586,train,4
+infectious/train_set/FU-nail-fungus/_17_6965.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:587,infectious:g587,train,3
+infectious/train_set/FU-nail-fungus/_17_7655.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:588,infectious:g588,val,0
+infectious/train_set/FU-nail-fungus/_18_210.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:589,infectious:g589,train,1
+infectious/train_set/FU-nail-fungus/_18_3929.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:590,infectious:g590,val,0
+infectious/train_set/FU-nail-fungus/_18_8327.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:591,infectious:g591,test,-1
+infectious/train_set/FU-nail-fungus/_19_2596.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:592,infectious:g592,train,1
+infectious/train_set/FU-nail-fungus/_19_4882.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:593,infectious:g593,test,-1
+infectious/train_set/FU-nail-fungus/_1_3035.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:594,infectious:g594,train,3
+infectious/train_set/FU-nail-fungus/_1_4487.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:595,infectious:g595,train,1
+infectious/train_set/FU-nail-fungus/_20_6229.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:596,infectious:g596,train,4
+infectious/train_set/FU-nail-fungus/_21_8209.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:597,infectious:g597,train,3
+infectious/train_set/FU-nail-fungus/_21_9438.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:598,infectious:g598,val,0
+infectious/train_set/FU-nail-fungus/_22_5416.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:599,infectious:g599,train,1
+infectious/train_set/FU-nail-fungus/_22_5524.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:600,infectious:g600,train,2
+infectious/train_set/FU-nail-fungus/_23_4269.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:601,infectious:g601,train,2
+infectious/train_set/FU-nail-fungus/_23_8739.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:602,infectious:g602,train,4
+infectious/train_set/FU-nail-fungus/_24_2604.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:603,infectious:g603,val,0
+infectious/train_set/FU-nail-fungus/_24_573.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:604,infectious:g604,val,0
+infectious/train_set/FU-nail-fungus/_25_16.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:605,infectious:g605,train,3
+infectious/train_set/FU-nail-fungus/_26_1769.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:606,infectious:g606,train,1
+infectious/train_set/FU-nail-fungus/_27_2601.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:607,infectious:g607,train,3
+infectious/train_set/FU-nail-fungus/_27_7800.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:608,infectious:g608,val,0
+infectious/train_set/FU-nail-fungus/_27_9420.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:609,infectious:g609,test,-1
+infectious/train_set/FU-nail-fungus/_28_3666.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:610,infectious:g610,val,0
+infectious/train_set/FU-nail-fungus/_29_3187.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:611,infectious:g611,val,0
+infectious/train_set/FU-nail-fungus/_29_855.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:612,infectious:g612,test,-1
+infectious/train_set/FU-nail-fungus/_29_9524.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:613,infectious:g613,train,1
+infectious/train_set/FU-nail-fungus/_2_1084.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:614,infectious:g614,train,2
+infectious/train_set/FU-nail-fungus/_2_2798.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:615,infectious:g615,test,-1
+infectious/train_set/FU-nail-fungus/_30_3413.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:616,infectious:g616,train,2
+infectious/train_set/FU-nail-fungus/_31_3154.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:617,infectious:g617,train,1
+infectious/train_set/FU-nail-fungus/_32_5553.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:618,infectious:g618,train,3
+infectious/train_set/FU-nail-fungus/_32_8718.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:619,infectious:g619,test,-1
+infectious/train_set/FU-nail-fungus/_33_9125.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:620,infectious:g620,train,2
+infectious/train_set/FU-nail-fungus/_34_238.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:621,infectious:g621,val,0
+infectious/train_set/FU-nail-fungus/_34_4460.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:622,infectious:g622,train,1
+infectious/train_set/FU-nail-fungus/_35_609.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:623,infectious:g623,test,-1
+infectious/train_set/FU-nail-fungus/_35_8216.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:624,infectious:g624,train,2
+infectious/train_set/FU-nail-fungus/_36_5614.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:625,infectious:g625,train,1
+infectious/train_set/FU-nail-fungus/_36_8244.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:626,infectious:g626,train,2
+infectious/train_set/FU-nail-fungus/_37_3778.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:627,infectious:g627,train,3
+infectious/train_set/FU-nail-fungus/_37_3886.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:628,infectious:g628,train,2
+infectious/train_set/FU-nail-fungus/_37_7916.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:629,infectious:g629,train,3
+infectious/train_set/FU-nail-fungus/_38_3898.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:630,infectious:g630,train,3
+infectious/train_set/FU-nail-fungus/_38_5107.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:631,infectious:g631,train,1
+infectious/train_set/FU-nail-fungus/_39_4981.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:632,infectious:g632,train,4
+infectious/train_set/FU-nail-fungus/_3_3279.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:633,infectious:g633,val,0
+infectious/train_set/FU-nail-fungus/_3_6280.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:634,infectious:g634,test,-1
+infectious/train_set/FU-nail-fungus/_40_9698.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:635,infectious:g635,train,2
+infectious/train_set/FU-nail-fungus/_41_7282.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:636,infectious:g636,train,1
+infectious/train_set/FU-nail-fungus/_41_7943.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:637,infectious:g637,train,1
+infectious/train_set/FU-nail-fungus/_42_1770.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:638,infectious:g638,train,2
+infectious/train_set/FU-nail-fungus/_42_6107.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:639,infectious:g639,train,1
+infectious/train_set/FU-nail-fungus/_43_3043.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:640,infectious:g640,test,-1
+infectious/train_set/FU-nail-fungus/_43_49.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:641,infectious:g641,train,3
+infectious/train_set/FU-nail-fungus/_44_3646.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:642,infectious:g642,test,-1
+infectious/train_set/FU-nail-fungus/_45_4318.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:643,infectious:g643,train,4
+infectious/train_set/FU-nail-fungus/_45_4671.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:644,infectious:g644,train,4
+infectious/train_set/FU-nail-fungus/_46_5785.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:645,infectious:g645,test,-1
+infectious/train_set/FU-nail-fungus/_46_7142.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:646,infectious:g646,train,1
+infectious/train_set/FU-nail-fungus/_47_4941.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:647,infectious:g647,train,2
+infectious/train_set/FU-nail-fungus/_48_7656.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:648,infectious:g648,test,-1
+infectious/train_set/FU-nail-fungus/_49_3358.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:649,infectious:g649,test,-1
+infectious/train_set/FU-nail-fungus/_49_8033.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:650,infectious:g650,val,0
+infectious/train_set/FU-nail-fungus/_4_1433.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:651,infectious:g651,train,1
+infectious/train_set/FU-nail-fungus/_4_7201.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:652,infectious:g652,train,1
+infectious/train_set/FU-nail-fungus/_50_4949.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:653,infectious:g653,test,-1
+infectious/train_set/FU-nail-fungus/_50_7991.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:654,infectious:g654,test,-1
+infectious/train_set/FU-nail-fungus/_51_6878.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:655,infectious:g655,train,2
+infectious/train_set/FU-nail-fungus/_51_8623.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:656,infectious:g656,train,2
+infectious/train_set/FU-nail-fungus/_52_5442.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:657,infectious:g657,val,0
+infectious/train_set/FU-nail-fungus/_53_2547.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:658,infectious:g658,test,-1
+infectious/train_set/FU-nail-fungus/_53_4789.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:659,infectious:g659,train,3
+infectious/train_set/FU-nail-fungus/_54_1452.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:660,infectious:g660,val,0
+infectious/train_set/FU-nail-fungus/_54_5205.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:661,infectious:g661,train,3
+infectious/train_set/FU-nail-fungus/_55_5623.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:662,infectious:g662,train,4
+infectious/train_set/FU-nail-fungus/_56_1344.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:663,infectious:g663,train,4
+infectious/train_set/FU-nail-fungus/_57_8539.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:664,infectious:g664,test,-1
+infectious/train_set/FU-nail-fungus/_58_6693.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:665,infectious:g665,train,1
+infectious/train_set/FU-nail-fungus/_58_842.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:666,infectious:g666,train,3
+infectious/train_set/FU-nail-fungus/_59_3996.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:667,infectious:g667,train,2
+infectious/train_set/FU-nail-fungus/_5_6910.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:668,infectious:g668,train,2
+infectious/train_set/FU-nail-fungus/_60_3146.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:669,infectious:g669,train,2
+infectious/train_set/FU-nail-fungus/_60_6886.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:670,infectious:g670,val,0
+infectious/train_set/FU-nail-fungus/_61_4215.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:671,infectious:g671,test,-1
+infectious/train_set/FU-nail-fungus/_61_460.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:672,infectious:g672,train,2
+infectious/train_set/FU-nail-fungus/_61_481.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:673,infectious:g673,val,0
+infectious/train_set/FU-nail-fungus/_62_4659.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:674,infectious:g674,train,2
+infectious/train_set/FU-nail-fungus/_62_7645.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:675,infectious:g675,val,0
+infectious/train_set/FU-nail-fungus/_63_2055.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:676,infectious:g676,train,4
+infectious/train_set/FU-nail-fungus/_63_3224.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:677,infectious:g677,train,4
+infectious/train_set/FU-nail-fungus/_64_1605.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:678,infectious:g678,test,-1
+infectious/train_set/FU-nail-fungus/_64_3121.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:679,infectious:g679,test,-1
+infectious/train_set/FU-nail-fungus/_65_1166.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:680,infectious:g680,val,0
+infectious/train_set/FU-nail-fungus/_65_1313.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:681,infectious:g681,test,-1
+infectious/train_set/FU-nail-fungus/_65_6128.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:682,infectious:g682,train,2
+infectious/train_set/FU-nail-fungus/_66_2991.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:683,infectious:g683,train,1
+infectious/train_set/FU-nail-fungus/_66_4500.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:684,infectious:g684,train,2
+infectious/train_set/FU-nail-fungus/_68_1057.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:685,infectious:g685,train,4
+infectious/train_set/FU-nail-fungus/_68_7583.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:686,infectious:g686,train,4
+infectious/train_set/FU-nail-fungus/_69_1965.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:687,infectious:g687,train,3
+infectious/train_set/FU-nail-fungus/_69_916.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:688,infectious:g688,test,-1
+infectious/train_set/FU-nail-fungus/_6_3568.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:689,infectious:g689,test,-1
+infectious/train_set/FU-nail-fungus/_70_9970.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:690,infectious:g690,train,3
+infectious/train_set/FU-nail-fungus/_71_1248.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:691,infectious:g691,test,-1
+infectious/train_set/FU-nail-fungus/_71_5722.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:692,infectious:g692,train,4
+infectious/train_set/FU-nail-fungus/_71_9396.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:693,infectious:g693,val,0
+infectious/train_set/FU-nail-fungus/_72_6223.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:694,infectious:g694,val,0
+infectious/train_set/FU-nail-fungus/_72_6861.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:695,infectious:g695,train,1
+infectious/train_set/FU-nail-fungus/_7_4864.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:696,infectious:g696,train,4
+infectious/train_set/FU-nail-fungus/_7_5618.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:697,infectious:g697,test,-1
+infectious/train_set/FU-nail-fungus/_7_7926.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:698,infectious:g698,test,-1
+infectious/train_set/FU-nail-fungus/_8_5946.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:699,infectious:g699,val,0
+infectious/train_set/FU-nail-fungus/_8_8908.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:700,infectious:g700,train,3
+infectious/train_set/FU-nail-fungus/_9_1492.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:701,infectious:g701,test,-1
+infectious/train_set/FU-nail-fungus/_9_8553.jpg,infectious,FU-nail-fungus,onychomycosis,easy_negative,train_set,infectious:702,infectious:g702,train,3
+infectious/train_set/FU-ringworm/0_FU-ringworm (38).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:703,infectious:g703,train,2
+infectious/train_set/FU-ringworm/100_FU-ringworm (59).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:140,infectious:g140,test,-1
+infectious/train_set/FU-ringworm/101_FU-ringworm (6).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:705,infectious:g705,train,4
+infectious/train_set/FU-ringworm/102_FU-ringworm (64).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:706,infectious:g706,train,4
+infectious/train_set/FU-ringworm/103_FU-ringworm (30).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:707,infectious:g707,train,1
+infectious/train_set/FU-ringworm/104_FU-ringworm (15).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:708,infectious:g708,train,2
+infectious/train_set/FU-ringworm/105_FU-ringworm (6).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:709,infectious:g709,train,2
+infectious/train_set/FU-ringworm/106_FU-ringworm (54).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:710,infectious:g710,val,0
+infectious/train_set/FU-ringworm/108_FU-ringworm (23).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:711,infectious:g711,test,-1
+infectious/train_set/FU-ringworm/109_FU-ringworm (47).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:712,infectious:g712,val,0
+infectious/train_set/FU-ringworm/10_FU-ringworm (70).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:713,infectious:g713,test,-1
+infectious/train_set/FU-ringworm/110_FU-ringworm (47).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:714,infectious:g714,train,4
+infectious/train_set/FU-ringworm/111_FU-ringworm (8).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:715,infectious:g715,train,4
+infectious/train_set/FU-ringworm/112_FU-ringworm (1).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:716,infectious:g716,train,3
+infectious/train_set/FU-ringworm/11_FU-ringworm (10).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:723,infectious:g717,train,2
+infectious/train_set/FU-ringworm/12_FU-ringworm (10).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:718,infectious:g718,train,2
+infectious/train_set/FU-ringworm/13_FU-ringworm (9).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:719,infectious:g719,train,4
+infectious/train_set/FU-ringworm/14_FU-ringworm (20).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:720,infectious:g720,train,1
+infectious/train_set/FU-ringworm/15_FU-ringworm (54).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:127,infectious:g121,train,3
+infectious/train_set/FU-ringworm/17_FU-ringworm (14).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:722,infectious:g722,test,-1
+infectious/train_set/FU-ringworm/18_FU-ringworm (10).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:723,infectious:g717,train,2
+infectious/train_set/FU-ringworm/19_FU-ringworm (68).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:723,infectious:g717,train,2
+infectious/train_set/FU-ringworm/1_FU-ringworm (72).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:725,infectious:g725,test,-1
+infectious/train_set/FU-ringworm/20_FU-ringworm (11).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:726,infectious:g726,test,-1
+infectious/train_set/FU-ringworm/22_FU-ringworm (13).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:727,infectious:g727,train,3
+infectious/train_set/FU-ringworm/23_FU-ringworm (53).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:728,infectious:g728,test,-1
+infectious/train_set/FU-ringworm/24_FU-ringworm (39).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:729,infectious:g729,val,0
+infectious/train_set/FU-ringworm/25_FU-ringworm (10).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:730,infectious:g730,val,0
+infectious/train_set/FU-ringworm/26_FU-ringworm (66).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:731,infectious:g731,train,3
+infectious/train_set/FU-ringworm/27_FU-ringworm (30).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:732,infectious:g732,train,4
+infectious/train_set/FU-ringworm/28_FU-ringworm (10).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:733,infectious:g733,val,0
+infectious/train_set/FU-ringworm/29_FU-ringworm (30).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:734,infectious:g734,val,0
+infectious/train_set/FU-ringworm/2_FU-ringworm (24).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:735,infectious:g735,test,-1
+infectious/train_set/FU-ringworm/30_FU-ringworm (44).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:736,infectious:g736,train,4
+infectious/train_set/FU-ringworm/33_FU-ringworm (72).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:725,infectious:g725,test,-1
+infectious/train_set/FU-ringworm/34_FU-ringworm (9).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:738,infectious:g738,train,1
+infectious/train_set/FU-ringworm/36_FU-ringworm (59).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:739,infectious:g739,train,1
+infectious/train_set/FU-ringworm/37_FU-ringworm (25).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:740,infectious:g740,train,2
+infectious/train_set/FU-ringworm/38_FU-ringworm (20).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:741,infectious:g741,train,2
+infectious/train_set/FU-ringworm/39_FU-ringworm (16).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:742,infectious:g742,val,0
+infectious/train_set/FU-ringworm/3_FU-ringworm (65).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:743,infectious:g743,test,-1
+infectious/train_set/FU-ringworm/41_FU-ringworm (1).png,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:744,infectious:g744,val,0
+infectious/train_set/FU-ringworm/43_FU-ringworm (73).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:745,infectious:g745,train,3
+infectious/train_set/FU-ringworm/45_FU-ringworm (21).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:746,infectious:g746,test,-1
+infectious/train_set/FU-ringworm/46_FU-ringworm (46).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:747,infectious:g747,train,1
+infectious/train_set/FU-ringworm/48_FU-ringworm (18).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:748,infectious:g748,test,-1
+infectious/train_set/FU-ringworm/49_FU-ringworm (9).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:749,infectious:g749,test,-1
+infectious/train_set/FU-ringworm/51_FU-ringworm (46).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:747,infectious:g747,train,1
+infectious/train_set/FU-ringworm/52_FU-ringworm (63).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:751,infectious:g751,train,1
+infectious/train_set/FU-ringworm/54_FU-ringworm (42).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:752,infectious:g752,train,2
+infectious/train_set/FU-ringworm/55_FU-ringworm (66).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:753,infectious:g753,train,3
+infectious/train_set/FU-ringworm/56_FU-ringworm (47).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:712,infectious:g712,val,0
+infectious/train_set/FU-ringworm/57_FU-ringworm (27).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:755,infectious:g755,train,2
+infectious/train_set/FU-ringworm/58_FU-ringworm (58).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:756,infectious:g756,test,-1
+infectious/train_set/FU-ringworm/59_FU-ringworm (64).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:706,infectious:g706,train,4
+infectious/train_set/FU-ringworm/5_FU-ringworm (38).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:758,infectious:g758,train,3
+infectious/train_set/FU-ringworm/60_FU-ringworm (10).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:723,infectious:g717,train,2
+infectious/train_set/FU-ringworm/61_FU-ringworm (69).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:760,infectious:g760,val,0
+infectious/train_set/FU-ringworm/63_FU-ringworm (18).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:761,infectious:g761,train,3
+infectious/train_set/FU-ringworm/65_FU-ringworm (63).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:751,infectious:g751,train,1
+infectious/train_set/FU-ringworm/66_FU-ringworm (62).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:763,infectious:g763,test,-1
+infectious/train_set/FU-ringworm/68_FU-ringworm (55).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:751,infectious:g751,train,1
+infectious/train_set/FU-ringworm/69_FU-ringworm (26).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:765,infectious:g765,train,4
+infectious/train_set/FU-ringworm/6_FU-ringworm (9).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:128,infectious:g128,test,-1
+infectious/train_set/FU-ringworm/70_FU-ringworm (8).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:767,infectious:g767,train,2
+infectious/train_set/FU-ringworm/71_FU-ringworm (50).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:768,infectious:g768,train,4
+infectious/train_set/FU-ringworm/72_FU-ringworm (12).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:769,infectious:g769,train,1
+infectious/train_set/FU-ringworm/74_FU-ringworm (4).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:770,infectious:g770,train,4
+infectious/train_set/FU-ringworm/78_FU-ringworm (55).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:771,infectious:g771,val,0
+infectious/train_set/FU-ringworm/79_FU-ringworm (33).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:772,infectious:g772,train,1
+infectious/train_set/FU-ringworm/7_FU-ringworm (16).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:773,infectious:g773,train,1
+infectious/train_set/FU-ringworm/80_FU-ringworm (44).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:774,infectious:g774,test,-1
+infectious/train_set/FU-ringworm/82_FU-ringworm (24).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:775,infectious:g775,train,1
+infectious/train_set/FU-ringworm/83_FU-ringworm (5).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:776,infectious:g776,train,2
+infectious/train_set/FU-ringworm/84_FU-ringworm (9).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:777,infectious:g777,test,-1
+infectious/train_set/FU-ringworm/85_FU-ringworm (61).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:778,infectious:g778,train,3
+infectious/train_set/FU-ringworm/86_FU-ringworm (10).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:723,infectious:g717,train,2
+infectious/train_set/FU-ringworm/88_FU-ringworm (57).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:780,infectious:g780,train,1
+infectious/train_set/FU-ringworm/89_FU-ringworm (40).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:781,infectious:g781,train,3
+infectious/train_set/FU-ringworm/8_FU-ringworm (7).jpeg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:782,infectious:g782,train,1
+infectious/train_set/FU-ringworm/90_FU-ringworm (32).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:783,infectious:g783,val,0
+infectious/train_set/FU-ringworm/91_FU-ringworm (1).png,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:784,infectious:g784,train,4
+infectious/train_set/FU-ringworm/92_FU-ringworm (45).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:785,infectious:g785,val,0
+infectious/train_set/FU-ringworm/93_FU-ringworm (8).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:715,infectious:g715,train,4
+infectious/train_set/FU-ringworm/95_FU-ringworm (29).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:787,infectious:g787,train,2
+infectious/train_set/FU-ringworm/96_FU-ringworm (54).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:788,infectious:g788,train,1
+infectious/train_set/FU-ringworm/97_FU-ringworm (24).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:789,infectious:g789,train,3
+infectious/train_set/FU-ringworm/98_FU-ringworm (53).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:790,infectious:g790,train,3
+infectious/train_set/FU-ringworm/99_FU-ringworm (39).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:791,infectious:g791,train,1
+infectious/train_set/FU-ringworm/9_FU-ringworm (70).jpg,infectious,FU-ringworm,tinea_corporis,easy_negative,train_set,infectious:792,infectious:g792,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/100_PA-cutaneous-larva-migrans (3).jpeg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:793,infectious:g793,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/101_PA-cutaneous-larva-migrans (60).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:794,infectious:g794,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/102_PA-cutaneous-larva-migrans (57).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:795,infectious:g795,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/105_PA-cutaneous-larva-migrans (47).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:796,infectious:g796,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/107_PA-cutaneous-larva-migrans (1).jpeg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:797,infectious:g797,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/108_PA-cutaneous-larva-migrans (62).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:798,infectious:g798,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/109_PA-cutaneous-larva-migrans (34).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:799,infectious:g799,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/10_PA-cutaneous-larva-migrans (2).jpeg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:152,infectious:g152,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/110_PA-cutaneous-larva-migrans (54).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:801,infectious:g801,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/112_PA-cutaneous-larva-migrans (1).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:802,infectious:g802,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/113_PA-cutaneous-larva-migrans (51).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:150,infectious:g150,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/114_PA-cutaneous-larva-migrans (59).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:804,infectious:g804,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/115_PA-cutaneous-larva-migrans (35).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:805,infectious:g805,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/116_PA-cutaneous-larva-migrans (3).jpeg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:806,infectious:g806,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/118_PA-cutaneous-larva-migrans (19).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:807,infectious:g807,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/120_PA-cutaneous-larva-migrans (44).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:808,infectious:g808,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/121_PA-cutaneous-larva-migrans (11).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:809,infectious:g809,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/122_PA-cutaneous-larva-migrans (35).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:810,infectious:g810,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/123_PA-cutaneous-larva-migrans (16).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:811,infectious:g811,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/12_PA-cutaneous-larva-migrans (23).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:812,infectious:g812,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/14_PA-cutaneous-larva-migrans (23).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:813,infectious:g813,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/15_PA-cutaneous-larva-migrans (42).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:814,infectious:g814,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/16_PA-cutaneous-larva-migrans (68).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:815,infectious:g815,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/17_PA-cutaneous-larva-migrans (65).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:816,infectious:g816,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/18_PA-cutaneous-larva-migrans (57).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:817,infectious:g817,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/19_PA-cutaneous-larva-migrans (16).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:818,infectious:g818,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/1_PA-cutaneous-larva-migrans (4).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:819,infectious:g819,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/20_PA-cutaneous-larva-migrans (31).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:159,infectious:g159,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/22_PA-cutaneous-larva-migrans (15).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:821,infectious:g821,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/23_PA-cutaneous-larva-migrans (20).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:822,infectious:g822,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/24_PA-cutaneous-larva-migrans (4).jpeg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:823,infectious:g823,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/26_PA-cutaneous-larva-migrans (52).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:824,infectious:g824,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/27_PA-cutaneous-larva-migrans (3).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:151,infectious:g151,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/28_PA-cutaneous-larva-migrans (54).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:801,infectious:g801,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/29_PA-cutaneous-larva-migrans (4).jpeg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:158,infectious:g158,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/30_PA-cutaneous-larva-migrans (1).png,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:828,infectious:g828,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/31_PA-cutaneous-larva-migrans (46).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:829,infectious:g829,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/32_PA-cutaneous-larva-migrans (9).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:154,infectious:g154,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/33_PA-cutaneous-larva-migrans (40).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:831,infectious:g831,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/34_PA-cutaneous-larva-migrans (9).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:154,infectious:g154,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/35_PA-cutaneous-larva-migrans (46).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:829,infectious:g829,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/36_PA-cutaneous-larva-migrans (60).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:834,infectious:g834,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/37_PA-cutaneous-larva-migrans (26).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:835,infectious:g835,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/38_PA-cutaneous-larva-migrans (19).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:807,infectious:g807,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/39_PA-cutaneous-larva-migrans (13).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:837,infectious:g837,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/3_PA-cutaneous-larva-migrans (4).jpeg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:158,infectious:g158,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/40_PA-cutaneous-larva-migrans (64).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:839,infectious:g839,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/41_PA-cutaneous-larva-migrans (4).jpeg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:158,infectious:g158,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/42_PA-cutaneous-larva-migrans (48).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:841,infectious:g841,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/43_PA-cutaneous-larva-migrans (45).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:842,infectious:g842,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/45_PA-cutaneous-larva-migrans (1).png,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:843,infectious:g843,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/46_PA-cutaneous-larva-migrans (62).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:844,infectious:g844,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/47_PA-cutaneous-larva-migrans (38).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:153,infectious:g153,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/48_PA-cutaneous-larva-migrans (64).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:839,infectious:g839,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/49_PA-cutaneous-larva-migrans (47).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:847,infectious:g847,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/50_PA-cutaneous-larva-migrans (46).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:829,infectious:g829,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/51_PA-cutaneous-larva-migrans (12).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:849,infectious:g849,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/52_PA-cutaneous-larva-migrans (54).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:850,infectious:g850,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/53_PA-cutaneous-larva-migrans (54).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:851,infectious:g851,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/55_PA-cutaneous-larva-migrans (56).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:160,infectious:g160,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/57_PA-cutaneous-larva-migrans (56).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:160,infectious:g160,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/58_PA-cutaneous-larva-migrans (20).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:822,infectious:g822,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/59_PA-cutaneous-larva-migrans (32).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:855,infectious:g855,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/60_PA-cutaneous-larva-migrans (65).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:816,infectious:g816,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/61_PA-cutaneous-larva-migrans (32).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:855,infectious:g855,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/62_PA-cutaneous-larva-migrans (56).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:858,infectious:g858,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/63_PA-cutaneous-larva-migrans (54).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:859,infectious:g859,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/64_PA-cutaneous-larva-migrans (64).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:860,infectious:g860,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/65_PA-cutaneous-larva-migrans (64).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:839,infectious:g839,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/67_PA-cutaneous-larva-migrans (19).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:807,infectious:g807,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/6_PA-cutaneous-larva-migrans (3).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:863,infectious:g863,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/70_PA-cutaneous-larva-migrans (28).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:149,infectious:g149,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/73_PA-cutaneous-larva-migrans (57).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:817,infectious:g817,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/74_PA-cutaneous-larva-migrans (55).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:866,infectious:g866,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/75_PA-cutaneous-larva-migrans (44).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:867,infectious:g867,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/76_PA-cutaneous-larva-migrans (4).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:815,infectious:g815,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/77_PA-cutaneous-larva-migrans (64).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:860,infectious:g860,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/78_PA-cutaneous-larva-migrans (5).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:870,infectious:g870,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/79_PA-cutaneous-larva-migrans (27).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:871,infectious:g871,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/7_PA-cutaneous-larva-migrans (16).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:872,infectious:g872,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/80_PA-cutaneous-larva-migrans (35).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:805,infectious:g805,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/81_PA-cutaneous-larva-migrans (39).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:874,infectious:g874,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/82_PA-cutaneous-larva-migrans (68).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:815,infectious:g815,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/83_PA-cutaneous-larva-migrans (49).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:876,infectious:g876,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/84_PA-cutaneous-larva-migrans (6).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:165,infectious:g165,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/85_PA-cutaneous-larva-migrans (12).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:878,infectious:g878,train,2
+infectious/train_set/PA-cutaneous-larva-migrans/87_PA-cutaneous-larva-migrans (32).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:879,infectious:g879,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/88_PA-cutaneous-larva-migrans (14).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:880,infectious:g880,val,0
+infectious/train_set/PA-cutaneous-larva-migrans/89_PA-cutaneous-larva-migrans (66).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:881,infectious:g881,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/8_PA-cutaneous-larva-migrans (18).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:882,infectious:g882,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/90_PA-cutaneous-larva-migrans (4).jpeg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:823,infectious:g823,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/91_PA-cutaneous-larva-migrans (28).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:149,infectious:g149,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/93_PA-cutaneous-larva-migrans (5).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:870,infectious:g870,train,3
+infectious/train_set/PA-cutaneous-larva-migrans/94_PA-cutaneous-larva-migrans (63).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:886,infectious:g886,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/95_PA-cutaneous-larva-migrans (42).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:887,infectious:g887,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/96_PA-cutaneous-larva-migrans (50).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:154,infectious:g154,train,1
+infectious/train_set/PA-cutaneous-larva-migrans/97_PA-cutaneous-larva-migrans (11).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:889,infectious:g889,test,-1
+infectious/train_set/PA-cutaneous-larva-migrans/98_PA-cutaneous-larva-migrans (22).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:890,infectious:g890,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/99_PA-cutaneous-larva-migrans (4).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:815,infectious:g815,train,4
+infectious/train_set/PA-cutaneous-larva-migrans/9_PA-cutaneous-larva-migrans (22).jpg,infectious,PA-cutaneous-larva-migrans,cutaneous_larva_migrans,easy_negative,train_set,infectious:892,infectious:g892,val,0
+infectious/train_set/VI-chickenpox/100_VI-chickenpox (2).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:893,infectious:g893,train,1
+infectious/train_set/VI-chickenpox/101_VI-chickenpox (12).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:193,infectious:g193,train,3
+infectious/train_set/VI-chickenpox/102_VI-chickenpox (2).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:186,infectious:g186,test,-1
+infectious/train_set/VI-chickenpox/103_VI-chickenpox (20).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:177,infectious:g177,train,4
+infectious/train_set/VI-chickenpox/104_VI-chickenpox (11).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:897,infectious:g897,train,3
+infectious/train_set/VI-chickenpox/106_VI-chickenpox (2).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:898,infectious:g898,train,2
+infectious/train_set/VI-chickenpox/108_VI-chickenpox (9).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:899,infectious:g899,train,2
+infectious/train_set/VI-chickenpox/109_VI-chickenpox (19).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:931,infectious:g900,train,1
+infectious/train_set/VI-chickenpox/10_VI-chickenpox (27).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:175,infectious:g175,train,2
+infectious/train_set/VI-chickenpox/110_VI-chickenpox (12).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:902,infectious:g902,train,1
+infectious/train_set/VI-chickenpox/112_VI-chickenpox (10).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:903,infectious:g903,val,0
+infectious/train_set/VI-chickenpox/113_VI-chickenpox (26).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:904,infectious:g904,test,-1
+infectious/train_set/VI-chickenpox/114_VI-chickenpox (22).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:190,infectious:g190,val,0
+infectious/train_set/VI-chickenpox/115_VI-chickenpox (27).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:906,infectious:g906,train,2
+infectious/train_set/VI-chickenpox/116_VI-chickenpox (1).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:180,infectious:g180,val,0
+infectious/train_set/VI-chickenpox/117_VI-chickenpox (2).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:186,infectious:g186,test,-1
+infectious/train_set/VI-chickenpox/118_VI-chickenpox (18).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:171,infectious:g171,test,-1
+infectious/train_set/VI-chickenpox/119_VI-chickenpox (15).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:192,infectious:g192,train,2
+infectious/train_set/VI-chickenpox/11_VI-chickenpox (12).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:902,infectious:g902,train,1
+infectious/train_set/VI-chickenpox/120_VI-chickenpox (3).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:912,infectious:g174,train,4
+infectious/train_set/VI-chickenpox/123_VI-chickenpox (14).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:194,infectious:g194,val,0
+infectious/train_set/VI-chickenpox/126_VI-chickenpox (26).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:914,infectious:g914,train,4
+infectious/train_set/VI-chickenpox/127_VI-chickenpox (20).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:915,infectious:g915,test,-1
+infectious/train_set/VI-chickenpox/128_VI-chickenpox (22).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:916,infectious:g916,train,4
+infectious/train_set/VI-chickenpox/129_VI-chickenpox (25).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:184,infectious:g184,test,-1
+infectious/train_set/VI-chickenpox/130_VI-chickenpox (11).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:897,infectious:g897,train,3
+infectious/train_set/VI-chickenpox/131_VI-chickenpox (8).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:919,infectious:g919,train,4
+infectious/train_set/VI-chickenpox/132_VI-chickenpox (20).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:178,infectious:g178,train,3
+infectious/train_set/VI-chickenpox/134_VI-chickenpox (3).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:921,infectious:g921,train,1
+infectious/train_set/VI-chickenpox/135_VI-chickenpox (9).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:922,infectious:g922,train,4
+infectious/train_set/VI-chickenpox/136_VI-chickenpox (27).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:906,infectious:g906,train,2
+infectious/train_set/VI-chickenpox/137_VI-chickenpox (3).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:924,infectious:g924,train,3
+infectious/train_set/VI-chickenpox/138_VI-chickenpox (11).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:189,infectious:g189,test,-1
+infectious/train_set/VI-chickenpox/139_VI-chickenpox (1).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:926,infectious:g926,test,-1
+infectious/train_set/VI-chickenpox/13_VI-chickenpox (22).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:916,infectious:g916,train,4
+infectious/train_set/VI-chickenpox/140_VI-chickenpox (27).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:906,infectious:g906,train,2
+infectious/train_set/VI-chickenpox/141_VI-chickenpox (15).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:192,infectious:g192,train,2
+infectious/train_set/VI-chickenpox/142_VI-chickenpox (5).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:946,infectious:g930,val,0
+infectious/train_set/VI-chickenpox/144_VI-chickenpox (19).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:931,infectious:g900,train,1
+infectious/train_set/VI-chickenpox/145_VI-chickenpox (8).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:932,infectious:g932,train,2
+infectious/train_set/VI-chickenpox/146_VI-chickenpox (17).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:933,infectious:g933,train,2
+infectious/train_set/VI-chickenpox/147_VI-chickenpox (25).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:899,infectious:g899,train,2
+infectious/train_set/VI-chickenpox/148_VI-chickenpox (12).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:902,infectious:g902,train,1
+infectious/train_set/VI-chickenpox/149_VI-chickenpox (12).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:902,infectious:g902,train,1
+infectious/train_set/VI-chickenpox/150_VI-chickenpox (2).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:937,infectious:g937,test,-1
+infectious/train_set/VI-chickenpox/151_VI-chickenpox (11).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:189,infectious:g189,test,-1
+infectious/train_set/VI-chickenpox/152_VI-chickenpox (18).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:171,infectious:g171,test,-1
+infectious/train_set/VI-chickenpox/153_VI-chickenpox (19).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:931,infectious:g900,train,1
+infectious/train_set/VI-chickenpox/154_VI-chickenpox (9).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:922,infectious:g922,train,4
+infectious/train_set/VI-chickenpox/155_VI-chickenpox (2).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:186,infectious:g186,test,-1
+infectious/train_set/VI-chickenpox/156_VI-chickenpox (9).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:899,infectious:g899,train,2
+infectious/train_set/VI-chickenpox/157_VI-chickenpox (14).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:194,infectious:g194,val,0
+infectious/train_set/VI-chickenpox/159_VI-chickenpox (22).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:190,infectious:g190,val,0
+infectious/train_set/VI-chickenpox/160_VI-chickenpox (5).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:946,infectious:g930,val,0
+infectious/train_set/VI-chickenpox/162_VI-chickenpox (2).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:947,infectious:g947,train,2
+infectious/train_set/VI-chickenpox/163_VI-chickenpox (15).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:192,infectious:g192,train,2
+infectious/train_set/VI-chickenpox/165_VI-chickenpox (8).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:932,infectious:g932,train,2
+infectious/train_set/VI-chickenpox/167_VI-chickenpox (12).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:193,infectious:g193,train,3
+infectious/train_set/VI-chickenpox/169_VI-chickenpox (8).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:932,infectious:g932,train,2
+infectious/train_set/VI-chickenpox/16_VI-chickenpox (3).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:921,infectious:g921,train,1
+infectious/train_set/VI-chickenpox/18_VI-chickenpox (1).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:953,infectious:g953,val,0
+infectious/train_set/VI-chickenpox/19_VI-chickenpox (15).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:954,infectious:g200,train,3
+infectious/train_set/VI-chickenpox/1_VI-chickenpox (12).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:955,infectious:g955,train,4
+infectious/train_set/VI-chickenpox/20_VI-chickenpox (5).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:954,infectious:g200,train,3
+infectious/train_set/VI-chickenpox/21_VI-chickenpox (1).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:180,infectious:g180,val,0
+infectious/train_set/VI-chickenpox/22_VI-chickenpox (24).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:180,infectious:g180,val,0
+infectious/train_set/VI-chickenpox/23_VI-chickenpox (10).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:959,infectious:g959,val,0
+infectious/train_set/VI-chickenpox/24_VI-chickenpox (16).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:960,infectious:g960,train,1
+infectious/train_set/VI-chickenpox/26_VI-chickenpox (23).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:961,infectious:g961,train,1
+infectious/train_set/VI-chickenpox/27_VI-chickenpox (2).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:962,infectious:g962,train,4
+infectious/train_set/VI-chickenpox/28_VI-chickenpox (13).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:963,infectious:g963,train,2
+infectious/train_set/VI-chickenpox/2_VI-chickenpox (8).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:964,infectious:g964,test,-1
+infectious/train_set/VI-chickenpox/31_VI-chickenpox (20).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:177,infectious:g177,train,4
+infectious/train_set/VI-chickenpox/32_VI-chickenpox (14).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:194,infectious:g194,val,0
+infectious/train_set/VI-chickenpox/33_VI-chickenpox (14).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:967,infectious:g967,test,-1
+infectious/train_set/VI-chickenpox/34_VI-chickenpox (15).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:192,infectious:g192,train,2
+infectious/train_set/VI-chickenpox/35_VI-chickenpox (1).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:926,infectious:g926,test,-1
+infectious/train_set/VI-chickenpox/36_VI-chickenpox (11).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:189,infectious:g189,test,-1
+infectious/train_set/VI-chickenpox/37_VI-chickenpox (24).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:180,infectious:g180,val,0
+infectious/train_set/VI-chickenpox/38_VI-chickenpox (3).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:912,infectious:g174,train,4
+infectious/train_set/VI-chickenpox/3_VI-chickenpox (17).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:169,infectious:g169,train,4
+infectious/train_set/VI-chickenpox/41_VI-chickenpox (2).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:974,infectious:g974,train,1
+infectious/train_set/VI-chickenpox/42_VI-chickenpox (1).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:182,infectious:g182,test,-1
+infectious/train_set/VI-chickenpox/43_VI-chickenpox (16).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:960,infectious:g960,train,1
+infectious/train_set/VI-chickenpox/44_VI-chickenpox (4).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:173,infectious:g173,train,4
+infectious/train_set/VI-chickenpox/45_VI-chickenpox (5).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:946,infectious:g930,val,0
+infectious/train_set/VI-chickenpox/46_VI-chickenpox (22).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:916,infectious:g916,train,4
+infectious/train_set/VI-chickenpox/47_VI-chickenpox (25).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:184,infectious:g184,test,-1
+infectious/train_set/VI-chickenpox/48_VI-chickenpox (17).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:169,infectious:g169,train,4
+infectious/train_set/VI-chickenpox/49_VI-chickenpox (22).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:916,infectious:g916,train,4
+infectious/train_set/VI-chickenpox/4_VI-chickenpox (2).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:167,infectious:g167,train,1
+infectious/train_set/VI-chickenpox/50_VI-chickenpox (24).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:984,infectious:g984,train,1
+infectious/train_set/VI-chickenpox/51_VI-chickenpox (11).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:897,infectious:g897,train,3
+infectious/train_set/VI-chickenpox/52_VI-chickenpox (3).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:986,infectious:g986,train,3
+infectious/train_set/VI-chickenpox/54_VI-chickenpox (20).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:915,infectious:g915,test,-1
+infectious/train_set/VI-chickenpox/55_VI-chickenpox (16).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:960,infectious:g960,train,1
+infectious/train_set/VI-chickenpox/57_VI-chickenpox (7).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:989,infectious:g989,train,4
+infectious/train_set/VI-chickenpox/58_VI-chickenpox (14).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:967,infectious:g967,test,-1
+infectious/train_set/VI-chickenpox/59_VI-chickenpox (20).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:915,infectious:g915,test,-1
+infectious/train_set/VI-chickenpox/5_VI-chickenpox (1).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:180,infectious:g180,val,0
+infectious/train_set/VI-chickenpox/61_VI-chickenpox (24).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:993,infectious:g993,train,4
+infectious/train_set/VI-chickenpox/62_VI-chickenpox (19).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:931,infectious:g900,train,1
+infectious/train_set/VI-chickenpox/63_VI-chickenpox (9).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:995,infectious:g995,train,3
+infectious/train_set/VI-chickenpox/64_VI-chickenpox (17).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:933,infectious:g933,train,2
+infectious/train_set/VI-chickenpox/65_VI-chickenpox (14).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:967,infectious:g967,test,-1
+infectious/train_set/VI-chickenpox/66_VI-chickenpox (8).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:932,infectious:g932,train,2
+infectious/train_set/VI-chickenpox/67_VI-chickenpox (12).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:902,infectious:g902,train,1
+infectious/train_set/VI-chickenpox/68_VI-chickenpox (3).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:912,infectious:g174,train,4
+infectious/train_set/VI-chickenpox/69_VI-chickenpox (14).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:967,infectious:g967,test,-1
+infectious/train_set/VI-chickenpox/6_VI-chickenpox (3).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:921,infectious:g921,train,1
+infectious/train_set/VI-chickenpox/70_VI-chickenpox (17).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1003,infectious:g1003,train,1
+infectious/train_set/VI-chickenpox/71_VI-chickenpox (8).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:932,infectious:g932,train,2
+infectious/train_set/VI-chickenpox/72_VI-chickenpox (27).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:175,infectious:g175,train,2
+infectious/train_set/VI-chickenpox/73_VI-chickenpox (6).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1006,infectious:g1006,train,3
+infectious/train_set/VI-chickenpox/74_VI-chickenpox (26).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1007,infectious:g1007,test,-1
+infectious/train_set/VI-chickenpox/75_VI-chickenpox (19).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1008,infectious:g1008,train,3
+infectious/train_set/VI-chickenpox/76_VI-chickenpox (13).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1009,infectious:g1009,train,2
+infectious/train_set/VI-chickenpox/77_VI-chickenpox (2).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:893,infectious:g893,train,1
+infectious/train_set/VI-chickenpox/78_VI-chickenpox (13).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1011,infectious:g1011,val,0
+infectious/train_set/VI-chickenpox/79_VI-chickenpox (15).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:954,infectious:g200,train,3
+infectious/train_set/VI-chickenpox/7_VI-chickenpox (9).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:922,infectious:g922,train,4
+infectious/train_set/VI-chickenpox/82_VI-chickenpox (17).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1014,infectious:g1014,test,-1
+infectious/train_set/VI-chickenpox/84_VI-chickenpox (7).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1015,infectious:g1015,train,3
+infectious/train_set/VI-chickenpox/85_VI-chickenpox (19).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1008,infectious:g1008,train,3
+infectious/train_set/VI-chickenpox/88_VI-chickenpox (6).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1017,infectious:g1017,val,0
+infectious/train_set/VI-chickenpox/89_VI-chickenpox (26).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1018,infectious:g1018,train,1
+infectious/train_set/VI-chickenpox/8_VI-chickenpox (1).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:926,infectious:g926,test,-1
+infectious/train_set/VI-chickenpox/90_VI-chickenpox (26).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1020,infectious:g1020,train,3
+infectious/train_set/VI-chickenpox/91_VI-chickenpox (3).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:986,infectious:g986,train,3
+infectious/train_set/VI-chickenpox/92_VI-chickenpox (10).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:903,infectious:g903,val,0
+infectious/train_set/VI-chickenpox/93_VI-chickenpox (12).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:193,infectious:g193,train,3
+infectious/train_set/VI-chickenpox/94_VI-chickenpox (24).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:1024,infectious:g1024,train,1
+infectious/train_set/VI-chickenpox/95_VI-chickenpox (3).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:986,infectious:g986,train,3
+infectious/train_set/VI-chickenpox/96_VI-chickenpox (15).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:954,infectious:g200,train,3
+infectious/train_set/VI-chickenpox/97_VI-chickenpox (11).jpg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:897,infectious:g897,train,3
+infectious/train_set/VI-chickenpox/99_VI-chickenpox (2).jpeg,infectious,VI-chickenpox,chickenpox,hard_negative,train_set,infectious:186,infectious:g186,test,-1
+infectious/train_set/VI-shingles/0_VI-shingles (28).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1029,infectious:g1029,train,4
+infectious/train_set/VI-shingles/101_VI-shingles (20).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1030,infectious:g1030,val,0
+infectious/train_set/VI-shingles/102_VI-shingles (13).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1031,infectious:g1031,val,0
+infectious/train_set/VI-shingles/103_VI-shingles (13).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1032,infectious:g1032,test,-1
+infectious/train_set/VI-shingles/104_VI-shingles (19).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1033,infectious:g1033,train,3
+infectious/train_set/VI-shingles/105_VI-shingles (5).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1034,infectious:g1034,test,-1
+infectious/train_set/VI-shingles/107_VI-shingles (13).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:229,infectious:g229,train,3
+infectious/train_set/VI-shingles/108_VI-shingles (8).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1036,infectious:g1036,train,1
+infectious/train_set/VI-shingles/109_VI-shingles (27).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1037,infectious:g1037,train,2
+infectious/train_set/VI-shingles/10_VI-shingles (24).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1038,infectious:g1038,train,1
+infectious/train_set/VI-shingles/110_VI-shingles (19).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1039,infectious:g1039,test,-1
+infectious/train_set/VI-shingles/111_VI-shingles (8).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1040,infectious:g1040,train,2
+infectious/train_set/VI-shingles/112_VI-shingles (2).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1041,infectious:g1041,train,1
+infectious/train_set/VI-shingles/113_VI-shingles (4).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1042,infectious:g1042,train,3
+infectious/train_set/VI-shingles/114_VI-shingles (1).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:221,infectious:g221,val,0
+infectious/train_set/VI-shingles/115_VI-shingles (19).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1044,infectious:g1044,train,4
+infectious/train_set/VI-shingles/116_VI-shingles (3).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1045,infectious:g1045,train,1
+infectious/train_set/VI-shingles/117_VI-shingles (14).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1046,infectious:g1046,train,4
+infectious/train_set/VI-shingles/118_VI-shingles (23).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1047,infectious:g1047,test,-1
+infectious/train_set/VI-shingles/119_VI-shingles (24).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1048,infectious:g1048,val,0
+infectious/train_set/VI-shingles/11_VI-shingles (28).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1049,infectious:g1049,test,-1
+infectious/train_set/VI-shingles/120_VI-shingles (29).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1050,infectious:g1050,val,0
+infectious/train_set/VI-shingles/121_VI-shingles (16).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1051,infectious:g1051,val,0
+infectious/train_set/VI-shingles/122_VI-shingles (25).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1052,infectious:g1052,train,2
+infectious/train_set/VI-shingles/123_VI-shingles (17).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:230,infectious:g230,test,-1
+infectious/train_set/VI-shingles/125_VI-shingles (25).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1054,infectious:g1054,train,4
+infectious/train_set/VI-shingles/126_VI-shingles (31).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1055,infectious:g1055,train,3
+infectious/train_set/VI-shingles/128_VI-shingles (12).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1056,infectious:g1056,train,4
+infectious/train_set/VI-shingles/129_VI-shingles (10).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1057,infectious:g1057,train,3
+infectious/train_set/VI-shingles/12_VI-shingles (20).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1058,infectious:g1058,train,2
+infectious/train_set/VI-shingles/130_VI-shingles (4).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:207,infectious:g207,val,0
+infectious/train_set/VI-shingles/131_VI-shingles (2).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1041,infectious:g1041,train,1
+infectious/train_set/VI-shingles/133_VI-shingles (26).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1061,infectious:g1061,train,4
+infectious/train_set/VI-shingles/134_VI-shingles (18).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1062,infectious:g1062,train,3
+infectious/train_set/VI-shingles/135_VI-shingles (20).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1058,infectious:g1058,train,2
+infectious/train_set/VI-shingles/140_VI-shingles (6).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:205,infectious:g205,train,1
+infectious/train_set/VI-shingles/141_VI-shingles (22).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1065,infectious:g1065,train,2
+infectious/train_set/VI-shingles/144_VI-shingles (5).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1066,infectious:g1066,test,-1
+infectious/train_set/VI-shingles/145_VI-shingles (3).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:210,infectious:g210,val,0
+infectious/train_set/VI-shingles/146_VI-shingles (16).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1068,infectious:g1068,val,0
+infectious/train_set/VI-shingles/147_VI-shingles (9).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:215,infectious:g215,train,2
+infectious/train_set/VI-shingles/14_VI-shingles (18).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1062,infectious:g1062,train,3
+infectious/train_set/VI-shingles/150_VI-shingles (31).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1071,infectious:g1071,test,-1
+infectious/train_set/VI-shingles/151_VI-shingles (1).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1072,infectious:g1072,train,4
+infectious/train_set/VI-shingles/152_VI-shingles (30).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1073,infectious:g216,train,1
+infectious/train_set/VI-shingles/153_VI-shingles (13).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:229,infectious:g229,train,3
+infectious/train_set/VI-shingles/154_VI-shingles (6).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1075,infectious:g1075,train,4
+infectious/train_set/VI-shingles/155_VI-shingles (7).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:208,infectious:g208,test,-1
+infectious/train_set/VI-shingles/156_VI-shingles (2).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1077,infectious:g1077,train,3
+infectious/train_set/VI-shingles/157_VI-shingles (34).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1078,infectious:g1078,val,0
+infectious/train_set/VI-shingles/159_VI-shingles (7).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1079,infectious:g1079,train,1
+infectious/train_set/VI-shingles/15_VI-shingles (16).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1051,infectious:g1051,val,0
+infectious/train_set/VI-shingles/162_VI-shingles (2).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1041,infectious:g1041,train,1
+infectious/train_set/VI-shingles/17_VI-shingles (27).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1082,infectious:g1082,val,0
+infectious/train_set/VI-shingles/19_VI-shingles (13).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1083,infectious:g1083,test,-1
+infectious/train_set/VI-shingles/1_VI-shingles (11).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1084,infectious:g1084,train,2
+infectious/train_set/VI-shingles/20_VI-shingles (17).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1085,infectious:g1085,train,2
+infectious/train_set/VI-shingles/21_VI-shingles (11).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1086,infectious:g1086,train,3
+infectious/train_set/VI-shingles/22_VI-shingles (3).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:210,infectious:g210,val,0
+infectious/train_set/VI-shingles/23_VI-shingles (4).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1088,infectious:g1088,test,-1
+infectious/train_set/VI-shingles/24_VI-shingles (28).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1029,infectious:g1029,train,4
+infectious/train_set/VI-shingles/26_VI-shingles (1).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1090,infectious:g1090,test,-1
+infectious/train_set/VI-shingles/28_VI-shingles (27).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1091,infectious:g1091,train,1
+infectious/train_set/VI-shingles/29_VI-shingles (10).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1057,infectious:g1057,train,3
+infectious/train_set/VI-shingles/2_VI-shingles (17).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1093,infectious:g1093,train,1
+infectious/train_set/VI-shingles/30_VI-shingles (20).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1094,infectious:g1094,val,0
+infectious/train_set/VI-shingles/32_VI-shingles (31).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1055,infectious:g1055,train,3
+infectious/train_set/VI-shingles/33_VI-shingles (16).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1096,infectious:g1096,train,2
+infectious/train_set/VI-shingles/34_VI-shingles (3).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1097,infectious:g1097,train,4
+infectious/train_set/VI-shingles/35_VI-shingles (34).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1098,infectious:g1098,train,3
+infectious/train_set/VI-shingles/36_VI-shingles (30).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1099,infectious:g1099,val,0
+infectious/train_set/VI-shingles/37_VI-shingles (25).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1054,infectious:g1054,train,4
+infectious/train_set/VI-shingles/38_VI-shingles (30).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1073,infectious:g216,train,1
+infectious/train_set/VI-shingles/39_VI-shingles (13).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1102,infectious:g1102,val,0
+infectious/train_set/VI-shingles/3_VI-shingles (12).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1103,infectious:g1103,test,-1
+infectious/train_set/VI-shingles/40_VI-shingles (23).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1104,infectious:g1104,train,4
+infectious/train_set/VI-shingles/41_VI-shingles (1).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:223,infectious:g223,train,1
+infectious/train_set/VI-shingles/43_VI-shingles (31).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1071,infectious:g1071,test,-1
+infectious/train_set/VI-shingles/44_VI-shingles (3).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1107,infectious:g1107,train,4
+infectious/train_set/VI-shingles/45_VI-shingles (21).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1108,infectious:g1108,train,2
+infectious/train_set/VI-shingles/46_VI-shingles (10).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1057,infectious:g1057,train,3
+infectious/train_set/VI-shingles/48_VI-shingles (24).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1110,infectious:g1110,train,1
+infectious/train_set/VI-shingles/49_VI-shingles (22).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1111,infectious:g1111,train,4
+infectious/train_set/VI-shingles/4_VI-shingles (2).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1112,infectious:g1112,test,-1
+infectious/train_set/VI-shingles/50_VI-shingles (14).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1145,infectious:g212,train,4
+infectious/train_set/VI-shingles/52_VI-shingles (5).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1114,infectious:g1114,train,3
+infectious/train_set/VI-shingles/53_VI-shingles (9).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1115,infectious:g1115,train,3
+infectious/train_set/VI-shingles/54_VI-shingles (34).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1116,infectious:g1116,train,3
+infectious/train_set/VI-shingles/55_VI-shingles (15).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1117,infectious:g1117,val,0
+infectious/train_set/VI-shingles/56_VI-shingles (31).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1071,infectious:g1071,test,-1
+infectious/train_set/VI-shingles/58_VI-shingles (22).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1111,infectious:g1111,train,4
+infectious/train_set/VI-shingles/59_VI-shingles (33).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1120,infectious:g1120,train,1
+infectious/train_set/VI-shingles/5_VI-shingles (23).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:202,infectious:g202,test,-1
+infectious/train_set/VI-shingles/60_VI-shingles (3).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:208,infectious:g208,test,-1
+infectious/train_set/VI-shingles/61_VI-shingles (20).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1058,infectious:g1058,train,2
+infectious/train_set/VI-shingles/62_VI-shingles (30).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1073,infectious:g216,train,1
+infectious/train_set/VI-shingles/63_VI-shingles (18).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1125,infectious:g1125,train,2
+infectious/train_set/VI-shingles/64_VI-shingles (1).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1126,infectious:g1126,test,-1
+infectious/train_set/VI-shingles/65_VI-shingles (9).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1127,infectious:g1127,train,3
+infectious/train_set/VI-shingles/67_VI-shingles (13).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1128,infectious:g1128,train,3
+infectious/train_set/VI-shingles/68_VI-shingles (10).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1057,infectious:g1057,train,3
+infectious/train_set/VI-shingles/69_VI-shingles (3).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:208,infectious:g208,test,-1
+infectious/train_set/VI-shingles/6_VI-shingles (2).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1112,infectious:g1112,test,-1
+infectious/train_set/VI-shingles/71_VI-shingles (4).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1042,infectious:g1042,train,3
+infectious/train_set/VI-shingles/72_VI-shingles (32).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1133,infectious:g1133,train,1
+infectious/train_set/VI-shingles/73_VI-shingles (19).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1039,infectious:g1039,test,-1
+infectious/train_set/VI-shingles/74_VI-shingles (30).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1073,infectious:g216,train,1
+infectious/train_set/VI-shingles/75_VI-shingles (32).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:222,infectious:g222,train,2
+infectious/train_set/VI-shingles/76_VI-shingles (2).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1137,infectious:g1137,train,1
+infectious/train_set/VI-shingles/77_VI-shingles (13).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1138,infectious:g1138,test,-1
+infectious/train_set/VI-shingles/79_VI-shingles (22).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1065,infectious:g1065,train,2
+infectious/train_set/VI-shingles/7_VI-shingles (32).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1140,infectious:g1140,test,-1
+infectious/train_set/VI-shingles/80_VI-shingles (11).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1141,infectious:g1141,train,4
+infectious/train_set/VI-shingles/81_VI-shingles (7).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:208,infectious:g208,test,-1
+infectious/train_set/VI-shingles/82_VI-shingles (15).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1143,infectious:g1143,train,3
+infectious/train_set/VI-shingles/83_VI-shingles (33).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1144,infectious:g1144,test,-1
+infectious/train_set/VI-shingles/84_VI-shingles (14).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1145,infectious:g212,train,4
+infectious/train_set/VI-shingles/85_VI-shingles (20).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1030,infectious:g1030,val,0
+infectious/train_set/VI-shingles/86_VI-shingles (25).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1054,infectious:g1054,train,4
+infectious/train_set/VI-shingles/87_VI-shingles (6).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1148,infectious:g1148,test,-1
+infectious/train_set/VI-shingles/88_VI-shingles (28).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1149,infectious:g1149,train,1
+infectious/train_set/VI-shingles/90_VI-shingles (14).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1145,infectious:g212,train,4
+infectious/train_set/VI-shingles/91_VI-shingles (7).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:208,infectious:g208,test,-1
+infectious/train_set/VI-shingles/92_VI-shingles (30).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1073,infectious:g216,train,1
+infectious/train_set/VI-shingles/94_VI-shingles (11).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1141,infectious:g1141,train,4
+infectious/train_set/VI-shingles/95_VI-shingles (1).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1154,infectious:g1154,train,3
+infectious/train_set/VI-shingles/96_VI-shingles (22).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1111,infectious:g1111,train,4
+infectious/train_set/VI-shingles/97_VI-shingles (11).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1086,infectious:g1086,train,3
+infectious/train_set/VI-shingles/98_VI-shingles (3).jpeg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:210,infectious:g210,val,0
+infectious/train_set/VI-shingles/9_VI-shingles (20).jpg,infectious,VI-shingles,herpes_zoster,zoster,train_set,infectious:1058,infectious:g1058,train,2
